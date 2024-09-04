@@ -1,6 +1,6 @@
 ## Week 1 (36)
 
-### Dag 1 (2 september 2024):
+### Dag 1 (2 september 2024)
 * Wat heb ik vandaag gedaan?
 
 Vandaag was de eerste kennismaking/introductie met mijn klas. We hebben onze eerste opdracht uitgelegd gekregen, een eigen visite kaartje coderen. Daarbij kwam het installeren van een aantal programma's waaronder: Visual Studio Code en Github. We hebben uitgelegd gekregen hoe we onze code kunnen forken en clonen in onze eigen Github.
@@ -17,7 +17,7 @@ http://www.homepage-maken.nl/htmlcursus/les6.php
 
 #  
 
-### Dag 2 (3 september 2024):
+### Dag 2 (3 september 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag hebben we onze eerste hoorcollege gekregen. We hebben een hele leerzame uitleg gekregen van Justus waarin hij inging op de basis van HTML, CSS en Javascript. We hebben geleerd wat properties zijn en hoe je deze linkt in de CSS. Daarnaast ben ik bezig geweest met het schetsen van mijn visitekaartje. Ik kwam op het idee om een voor en achterkant te maken en deze te laten switchen doormiddel van een flipkaart of een switch knop.
@@ -37,7 +37,7 @@ https://www.sliderrevolution.com/resources/css-flip-cards/
 
 #  
 
-### Dag 3 (4 september 2024):
+### Dag 3 (4 september 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
@@ -52,7 +52,7 @@ Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een 
 Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
 https://www.w3schools.com/howto/howto_css_flip_card.asp
 
-### Dag 4 (5 september 2024):
+### Dag 4 (5 september 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
@@ -69,7 +69,7 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 #  
 
-### Dag 5 (6 september 2024):
+### Dag 5 (6 september 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
@@ -88,7 +88,7 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 ## Week 2 (37)
 
-### Dag 6 (9 september 2024):
+### Dag 6 (9 september 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
