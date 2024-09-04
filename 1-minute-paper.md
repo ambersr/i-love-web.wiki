@@ -52,6 +52,8 @@ Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een 
 Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
 https://www.w3schools.com/howto/howto_css_flip_card.asp
 
+# 
+
 ### Dag 4 (5 september 2024)
 * Wat heb ik vandaag gedaan? 
 
@@ -87,6 +89,7 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 #  
 
 ### Notities week 1
+<img width="400" alt="Scherm­afbeelding 2024-09-04 om 17 22 44" src="https://github.com/user-attachments/assets/0d1eee10-5dcb-436d-ada4-80af0ad80c65">
 
 # 
 
