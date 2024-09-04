@@ -15,6 +15,8 @@ Vandaag was de eerste kennismaking/introductie met mijn klas. We hebben onze eer
 Korte uitleg met wanneer je Ul, Ol en Dl gebruikt in de code.
 http://www.homepage-maken.nl/htmlcursus/les6.php
 
+#  
+
 ### Dag 2 (3 september 2024):
 * Wat heb ik vandaag gedaan? 
 
