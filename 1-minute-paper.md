@@ -86,6 +86,10 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 #  
 
+### Notities week 1
+
+# 
+
 ## Week 2 (37)
 
 ### Dag 6 (9 september 2024)
