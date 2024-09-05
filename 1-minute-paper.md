@@ -57,12 +57,12 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 ### Dag 4 (5 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
+Vandaag hebben we een introductie gekregen over over JavaScript. Hierin hebben we meer duidelijkheid gekregen over hoe je Javascript gebruikt en wat de functie is. Ook ben ik weer aan de slag gegaan met mijn visitekaartje. Ik heb een switch button erin gezet met behulp van Javascript code.
 
 * Schrijf 3 vragen op.
-1. Hoe maak ik een flip kaart?
-2. Moet je voor een flip kaart CSS gebruiken?
-3. Gebruik ik de juiste properties?
+1. Wat betekenen alle Javascript elementen?
+2. Welke functies zijn er te gebruiken?
+3. Hoe doe ik een toggle switch button linken met JavaScript zodat het kaartje switched?
 
 * Dit wil ik nog uitzoeken of lezen..
 
