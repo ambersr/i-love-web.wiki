@@ -74,7 +74,7 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 ### Dag 5 (6 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
+Ik ben vandaag bezig geweest met het zo ver mogelijk afmaken van mijn visitekaartje. Deze heb ik door 3 mensen laten reviewen. In deze feedback staan de punten die ik kan verbeteren en wat ik nog moet aanpassen. Aan het einde van de dag hebben we een expo waarin we onze visitekaartjes aan medestudenten hebben laten zien.
 
 * Schrijf 3 vragen op.
 1. Hoe maak ik een flip kaart?
