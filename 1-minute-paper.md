@@ -77,15 +77,14 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 Ik ben vandaag bezig geweest met het zo ver mogelijk afmaken van mijn visitekaartje. Deze heb ik door 3 mensen laten reviewen. In deze feedback staan de punten die ik kan verbeteren en wat ik nog moet aanpassen. Aan het einde van de dag hebben we een expo waarin we onze visitekaartjes aan medestudenten hebben laten zien.
 
 * Schrijf 3 vragen op.
-1. Hoe maak ik een flip kaart?
-2. Moet je voor een flip kaart CSS gebruiken?
-3. Gebruik ik de juiste properties?
+1. Hoe maak ik mijn visitekaartje goed responsive?
+2. Wat zijn de belangrijkste functies in Javascript?
+3. Welke browser is het belangrijkst om te testen?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
-https://www.w3schools.com/howto/howto_css_flip_card.asp
-
+Game om Javascript te leren:
+https://www.codingame.com/ide/puzzle/onboarding
 #  
 
 ### Notities week 1
