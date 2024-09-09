@@ -97,16 +97,15 @@ https://www.codingame.com/ide/puzzle/onboarding
 ### Dag 6 (9 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
+Vandaag hebben we groepjes van 3 gevormd. Samen met Clarice en Julia ga ik een squad page maken. Hierop worden alle studenten van squad G1 getoond. We hebben al een start gemaakt aan het schetsen en designen. Morgen gaan we elkaars designs en wensen bespreken en dan is het de bedoeling dat we gaan beginnen met bouwen van de website. 
 
 * Schrijf 3 vragen op.
-1. Hoe maak ik een flip kaart?
-2. Moet je voor een flip kaart CSS gebruiken?
-3. Gebruik ik de juiste properties?
+1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
+2. Hoe werk je met meerdere mensen in 1 html bestand?
+3. Hoe codeer je een sticky navigatie?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
-https://www.w3schools.com/howto/howto_css_flip_card.asp
-
+Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
+https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 #  
