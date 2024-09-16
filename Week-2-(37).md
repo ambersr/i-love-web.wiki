@@ -44,6 +44,8 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
 
 Vandaag hebben we in de ochtend een workshop gekregen over media query's van Dorien. Ik heb mijn schetsen van afgelopen maandag uitgewerkt in breakdown schetsen. Hierin heb ik aangegeven wat de breakpoint zou zijn.
 
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 31 11" src="https://github.com/user-attachments/assets/9c66c615-81d8-4bdb-a1c3-8371b5f6a2f1">
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 31 21" src="https://github.com/user-attachments/assets/a43724ef-90ec-4cc7-99f0-7d62bdad361b">
 
 
 * Schrijf 3 vragen op.
@@ -63,7 +65,6 @@ https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 Vandaag hebben we geen nieuwe uitleg gekregen. Ik heb daarom goed kunnen doorwerken aan de code van de squadpage. Ik heb de uitleg van gister toegepast in mijn code. Ik heb geprobeerd mijn code al een klein beetje responsive te maken. Helaas lukt het grid niet responsive volgens de uitleg van Sanne dus dit ga ik morgen even navragen. Ook heb ik het grid van de studenten en campus cards uitgetekend op papier. Hierdoor kon ik goed nagaan welke code ik moet gaan gebruiken.
 
 <img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 29 09" src="https://github.com/user-attachments/assets/35421f64-421d-4611-89d2-112040b9bc75">
-
 <img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 12 34" src="https://github.com/user-attachments/assets/aa165e50-58a6-4517-afbb-2bcaf7d71a78">
 
 * Schrijf 3 vragen op.
