@@ -4,6 +4,8 @@
 Vandaag was de eerste kennismaking/introductie met mijn klas. We hebben onze eerste opdracht uitgelegd gekregen, een eigen visite kaartje coderen. Daarbij kwam het installeren van een aantal programma's waaronder: Visual Studio Code en Github. We hebben uitgelegd gekregen hoe we onze code kunnen forken en clonen in onze eigen Github.
 
 ![kennismaking-brainstorm-schets](https://github.com/user-attachments/assets/dd9b1597-5caa-408a-bee4-b4dadb73efae width=100)
+<img src="https://github.com/user-attachments/assets/dd9b1597-5caa-408a-bee4-b4dadb73efae" width="100" height="100">
+
 
 * Schrijf 3 vragen op.
 1. Als je de code update wordt dit dan ook gelijk geüpdate in Github?
