@@ -69,7 +69,9 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 Vandaag hebben we een introductie gekregen over over JavaScript. Hierin hebben we meer duidelijkheid gekregen over hoe je Javascript gebruikt en wat de functie is. Ook ben ik weer aan de slag gegaan met mijn visitekaartje. Ik heb een switch button erin gezet met behulp van Javascript code.
 
-linkje naar javascript code: https://github.com/ambersr/your-tribe-profile-card/blob/2dc1687b10244bbafecfad5aef7c4d484fdc3e81/scripts/script.js#L1-L17
+Linkje naar visitekaartje: https://ambersr.github.io/your-tribe-profile-card/
+
+Linkje naar javascript code: https://github.com/ambersr/your-tribe-profile-card/blob/2dc1687b10244bbafecfad5aef7c4d484fdc3e81/scripts/script.js#L1-L17
 
 * Schrijf 3 vragen op.
 1. Wat betekenen alle Javascript elementen?
