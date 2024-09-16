@@ -5,7 +5,6 @@ Vandaag was de eerste kennismaking/introductie met mijn klas. We hebben onze eer
 
 <img src="https://github.com/user-attachments/assets/dd9b1597-5caa-408a-bee4-b4dadb73efae" width="300">
 
-
 * Schrijf 3 vragen op.
 1. Als je de code update wordt dit dan ook gelijk geüpdate in Github?
 2. Moet je voor een flip kaart CSS gebruiken?
@@ -23,7 +22,7 @@ http://www.homepage-maken.nl/htmlcursus/les6.php
 
 Vandaag hebben we onze eerste hoorcollege gekregen. We hebben een hele leerzame uitleg gekregen van Justus waarin hij inging op de basis van HTML, CSS en Javascript. We hebben geleerd wat properties zijn en hoe je deze linkt in de CSS. Daarnaast ben ik bezig geweest met het schetsen van mijn visitekaartje. Ik kwam op het idee om een voor en achterkant te maken en deze te laten switchen doormiddel van een flipkaart of een switch knop.
 
-<img src="https://github.com/user-attachments/assets/f19c79e8-aa15-45ba-b91b-5e6884ecb40a" width="300">
+<img src="https://github.com/user-attachments/assets/cc1f1912-9699-4eae-be6f-b749af64825a" width="300">
 
 * Schrijf 3 vragen op.
 1. Hoe wil ik mijn kaartje uitbreiden of laten switchen?
