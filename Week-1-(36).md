@@ -24,6 +24,9 @@ Vandaag hebben we onze eerste hoorcollege gekregen. We hebben een hele leerzame 
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/14bff11e-ab0b-414c-9223-ceb43f795ac9">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/35806796-b058-47ec-8b30-f46baa26963a">
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 03 00" src="https://github.com/user-attachments/assets/428c9d8b-628c-4ef5-9a2e-2fae54408115">
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 04 35" src="https://github.com/user-attachments/assets/5f66c6c8-f2e1-4ef0-aaf1-17a56c217073">
+
 
 * Schrijf 3 vragen op.
 1. Hoe wil ik mijn kaartje uitbreiden of laten switchen?
