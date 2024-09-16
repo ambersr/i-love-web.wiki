@@ -7,6 +7,7 @@ Vandaag hebben we groepjes van 3 gevormd. Samen met Clarice en Julia ga ik een s
 <img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 20 05" src="https://github.com/user-attachments/assets/8a5c3116-d29a-408d-9884-232115023699">
 <img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 25 29" src="https://github.com/user-attachments/assets/0614efe8-e594-402f-992e-39b46483375d">
 <img width="350" alt="Scherm­afbeelding 2024-09-16 om 17 25 00" src="https://github.com/user-attachments/assets/8e546811-f654-4010-bd71-ec242e96c0d6">
+<img width="434" alt="Scherm­afbeelding 2024-09-16 om 18 32 56" src="https://github.com/user-attachments/assets/bc34a9b7-3763-4891-98cd-13d41e018b80">
 
 * Schrijf 3 vragen op.
 1. Wat zijn handige programma's om als frontender in samen te werken?
