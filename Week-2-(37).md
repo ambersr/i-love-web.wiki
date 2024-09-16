@@ -9,9 +9,9 @@ Vandaag hebben we groepjes van 3 gevormd. Samen met Clarice en Julia ga ik een s
 <img width="350" alt="Scherm­afbeelding 2024-09-16 om 17 25 00" src="https://github.com/user-attachments/assets/8e546811-f654-4010-bd71-ec242e96c0d6">
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Wat zijn handige programma's om als frontender in samen te werken?
+2. Moet je altijd een planning vooraf maken als je gaat starten aan een project?
+3. Hoe werkt je gemakkelijk samen in projecten?
 
 * Dit wil ik nog uitzoeken of lezen..
 
@@ -22,29 +22,29 @@ https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 ### Dag 7 (10 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we in ons groepje de individuele designs van iedereen besproken. We waren het al gauw eens over de opbouw. Alleen de stijlen lagen wel wat uit elkaar. We hebben besloten om al wel te gaan coderen met iedereen dezelfde opbouw, maar de layout mag ieder naar eigen voorkeur bepalen. Aan de hand van deze conclusies heb ik een begin gemaakt aan de opbouw van de HTML code.
+In de ochtend hebben we eerst een workshop over CSS en grid gekregen van Sanne. We hebben oefeningen gekregen waarop je gaat experimenteren met verschillende grid layouts. Daarna hebben we in ons groepje de individuele designs van iedereen besproken. We waren het al gauw eens over de opbouw. Alleen de stijlen lagen wel wat uit elkaar. We hebben besloten om al wel te gaan coderen met iedereen dezelfde opbouw, maar de layout mag ieder naar eigen voorkeur bepalen. Aan de hand van deze conclusies heb ik al een begin gemaakt aan de opbouw van de HTML code. 
 
 Linkje naar Figma bestand: https://www.figma.com/design/ID0gXOfa6vxaMRj2leorYf/Squad-Page-Wireframes---de-Eendtjes?node-id=237-2146&t=hAGtoe7UokFngNyL-1
 
 <img width="400" alt="Scherm­afbeelding 2024-09-16 om 17 30 06" src="https://github.com/user-attachments/assets/d92588eb-69c0-470b-a20c-f1a9d5a0c5b6">
 <img width="500" alt="Scherm­afbeelding 2024-09-16 om 17 30 33" src="https://github.com/user-attachments/assets/588f5d5c-362e-4263-9e85-92527b009f3f">
 
-
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
 2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+3. Hoe stel je een grid in Figma?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
-#  
+Linkje naar een uitleg over grid:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout
 
 ### Dag 8 (11 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+Vandaag hebben we in de ochtend een workshop gekregen over media query's van Dorien. Ik heb mijn schetsen van afgelopen maandag uitgewerkt in breakdown schetsen. Hierin heb ik aangegeven wat de breakpoint zou zijn.
+
+
 
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
@@ -60,31 +60,32 @@ https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 ### Dag 9 (12 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+Vandaag hebben we geen nieuwe uitleg gekregen. Ik heb daarom goed kunnen doorwerken aan de code van de squadpage. Ik heb de uitleg van gister toegepast in mijn code. Ik heb geprobeerd mijn code al een klein beetje responsive te maken. Helaas lukt het grid niet responsive volgens de uitleg van Sanne dus dit ga ik morgen even navragen.
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Heb je voor een carousel altijd Javascript nodig?
+2. Hoe werkt een pagination?
+3. Waarom geeft het nesten van een media query een foutmelding in de validator?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
-#  
+Linkje naar hoe je een pagination op een ul li maakt:
+https://codepen.io/SitePoint/pen/KKbwMyO#  
 
 ### Dag 10 (13 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+In de ochtend hebben we een code/design review gedaan. Wij hebben voor de squadpage van het groepje van Marcin een issue via Github geschreven en hierin hebben we aangegeven wat er goed gaat en wat nog verbeterd kan worden. Daarnaast hebben ze ook over mijn squadpage een issue geschreven.
+
+Linkje naar de issue naar die van Marcin zijn groep: https://github.com/DeBosOs/Geef-een-tien-ofzo/issues/2
+Linkje naar de issue van Marcin over mijn squadpage: https://github.com/julia-stevens/your-tribe-squad-page/issues/5
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Hoe zorg je voor een goede samenwerking binnen een project?
+2. Hoe pakken andere groepjes het maken van een squadpage op?
+3. Hoe kunnen we de issues bij onze squadpage overzichtelijk implementeren?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
-#  
+Linkje naar een blog dat gaat over een effectieve samenwerking tussen frontenders:
+https://www.ironhack.com/nl/blog/effectieve-samenwerking-tussen-frontend-developers-en-ux-ui-designers
