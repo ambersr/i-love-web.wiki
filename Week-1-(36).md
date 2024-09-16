@@ -48,6 +48,10 @@ https://www.sliderrevolution.com/resources/css-flip-cards/
 
 Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
 
+Linkje naar Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/Visitekaartje-van-Amber-Schalker?node-id=0-1&t=bwLNnCoYvXnQFFtD-1
+
+<img width="400" alt="Scherm­afbeelding 2024-09-04 om 17 22 44" src="https://github.com/user-attachments/assets/0d1eee10-5dcb-436d-ada4-80af0ad80c65">
+
 * Schrijf 3 vragen op.
 1. Hoe maak ik een flip kaart?
 2. Moet je voor een flip kaart CSS gebruiken?
@@ -64,6 +68,8 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 * Wat heb ik vandaag gedaan? 
 
 Vandaag hebben we een introductie gekregen over over JavaScript. Hierin hebben we meer duidelijkheid gekregen over hoe je Javascript gebruikt en wat de functie is. Ook ben ik weer aan de slag gegaan met mijn visitekaartje. Ik heb een switch button erin gezet met behulp van Javascript code.
+
+linkje naar javascript code: https://github.com/ambersr/your-tribe-profile-card/blob/2dc1687b10244bbafecfad5aef7c4d484fdc3e81/scripts/script.js#L1-L17
 
 * Schrijf 3 vragen op.
 1. Wat betekenen alle Javascript elementen?
@@ -82,6 +88,11 @@ https://www.w3schools.com/howto/howto_css_flip_card.asp
 
 Ik ben vandaag bezig geweest met het zo ver mogelijk afmaken van mijn visitekaartje. Deze heb ik door 3 mensen laten reviewen. In deze feedback staan de punten die ik kan verbeteren en wat ik nog moet aanpassen. Aan het einde van de dag hebben we een expo waarin we onze visitekaartjes aan medestudenten hebben laten zien.
 
+Issues van mijn visitekaartje: 
+1. Julia: https://github.com/ambersr/your-tribe-profile-card/issues/1
+2. Jules: https://github.com/ambersr/your-tribe-profile-card/issues/2
+3. Kim: https://github.com/ambersr/your-tribe-profile-card/issues/3
+
 * Schrijf 3 vragen op.
 1. Hoe maak ik mijn visitekaartje goed responsive?
 2. Wat zijn de belangrijkste functies in Javascript?
@@ -92,7 +103,3 @@ Ik ben vandaag bezig geweest met het zo ver mogelijk afmaken van mijn visitekaar
 Game om Javascript te leren:
 https://www.codingame.com/ide/puzzle/onboarding
 #  
-
-### Notities week 1
-<img width="400" alt="Scherm­afbeelding 2024-09-04 om 17 22 44" src="https://github.com/user-attachments/assets/0d1eee10-5dcb-436d-ada4-80af0ad80c65">
-
