@@ -3,6 +3,15 @@
 
 Vandaag hebben we groepjes van 3 gevormd. Samen met Clarice en Julia ga ik een squad page maken. Hierop worden alle studenten van squad G1 getoond. We hebben al een start gemaakt aan het schetsen en designen. Morgen gaan we elkaars designs en wensen bespreken en dan is het de bedoeling dat we gaan beginnen met bouwen van de website. 
 
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 19 51" src="https://github.com/user-attachments/assets/4937ed78-4229-4106-a7f4-213d2e8ae67e">
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 20 05" src="https://github.com/user-attachments/assets/8a5c3116-d29a-408d-9884-232115023699">
+
+Schetsen:
+<img width="389" alt="Scherm­afbeelding 2024-09-16 om 17 25 29" src="https://github.com/user-attachments/assets/0614efe8-e594-402f-992e-39b46483375d">
+<img width="430" alt="Scherm­afbeelding 2024-09-16 om 17 25 00" src="https://github.com/user-attachments/assets/8e546811-f654-4010-bd71-ec242e96c0d6">
+
+
+
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
 2. Hoe werk je met meerdere mensen in 1 html bestand?
@@ -17,7 +26,7 @@ https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 ### Dag 7 (10 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we in ons groepje het design besproken. Aan de hand van onze conclusies heb ik een begin gemaakt aan de opbouw van de HTML code. Samen met mijn groepje hebben we de opbouw besproken in
+Vandaag hebben we in ons groepje de individuele designs van iedereen besproken. We waren het al gauw eens over de opbouw. Alleen de stijlen lagen wel wat uit elkaar. We hebben besloten om al wel te gaan coderen met iedereen dezelfde opbouw, maar de layout mag ieder naar eigen voorkeur bepalen. Aan de hand van deze conclusies heb ik een begin gemaakt aan de opbouw van de HTML code.
 
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
