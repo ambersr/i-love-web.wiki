@@ -60,7 +60,11 @@ https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
 ### Dag 9 (12 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we geen nieuwe uitleg gekregen. Ik heb daarom goed kunnen doorwerken aan de code van de squadpage. Ik heb de uitleg van gister toegepast in mijn code. Ik heb geprobeerd mijn code al een klein beetje responsive te maken. Helaas lukt het grid niet responsive volgens de uitleg van Sanne dus dit ga ik morgen even navragen.
+Vandaag hebben we geen nieuwe uitleg gekregen. Ik heb daarom goed kunnen doorwerken aan de code van de squadpage. Ik heb de uitleg van gister toegepast in mijn code. Ik heb geprobeerd mijn code al een klein beetje responsive te maken. Helaas lukt het grid niet responsive volgens de uitleg van Sanne dus dit ga ik morgen even navragen. Ook heb ik het grid van de studenten en campus cards uitgetekend op papier. Hierdoor kon ik goed nagaan welke code ik moet gaan gebruiken.
+
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 29 09" src="https://github.com/user-attachments/assets/35421f64-421d-4611-89d2-112040b9bc75">
+
+<img width="300" alt="Scherm­afbeelding 2024-09-16 om 18 12 34" src="https://github.com/user-attachments/assets/aa165e50-58a6-4517-afbb-2bcaf7d71a78">
 
 * Schrijf 3 vragen op.
 1. Heb je voor een carousel altijd Javascript nodig?
