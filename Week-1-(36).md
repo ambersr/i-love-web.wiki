@@ -22,10 +22,7 @@ http://www.homepage-maken.nl/htmlcursus/les6.php
 
 Vandaag hebben we onze eerste hoorcollege gekregen. We hebben een hele leerzame uitleg gekregen van Justus waarin hij inging op de basis van HTML, CSS en Javascript. We hebben geleerd wat properties zijn en hoe je deze linkt in de CSS. Daarnaast ben ik bezig geweest met het schetsen van mijn visitekaartje. Ik kwam op het idee om een voor en achterkant te maken en deze te laten switchen doormiddel van een flipkaart of een switch knop.
 
-<img src="https://github.com/user-attachments/assets/cc1f1912-9699-4eae-be6f-b749af64825a" width="300">
-![schets-grid-s
-![aantekeningen-1-html-css](https://github.com/user-attachments/assets/9b4bacb1-3356-4c48-b0de-73de7c87b4cd)
-tudent-card](https://github.com/user-attachments/assets/1236de74-ef77-4cb8-b8a5-d3b2e2e4d701)
+<img width="415" alt="image" src="https://github.com/user-attachments/assets/35806796-b058-47ec-8b30-f46baa26963a">
 
 * Schrijf 3 vragen op.
 1. Hoe wil ik mijn kaartje uitbreiden of laten switchen?
