@@ -22,6 +22,10 @@ https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-grids-with-g
 
 In de ochtend krijgen we een workshop over CSS basics over transform & transition. Daarna zijn we aan de slag gegaan met onze squadpage. We hebben een verdeling en planning bedacht.
 
+<img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 14" src="https://github.com/user-attachments/assets/2cb60b51-c0aa-4f68-9279-4808eae4b866">
+<img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/fb5048ec-fc54-45d6-abba-7694e6fac8a3">
+
+
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
 2. Hoe werk je met meerdere mensen in 1 html bestand?
