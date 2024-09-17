@@ -20,7 +20,7 @@ https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-grids-with-g
 ### Dag 16 (17 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+In de ochtend krijgen we een workshop over CSS basics over transform & transition. Daarna zijn we aan de slag gegaan met onze squadpage. We hebben een verdeling en planning bedacht.
 
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
