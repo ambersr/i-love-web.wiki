@@ -20,7 +20,7 @@ https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-grids-with-g
 ### Dag 16 (17 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-In de ochtend krijgen we een workshop over CSS basics over transform & transition. Daarna zijn we aan de slag gegaan met onze squadpage. We hebben een verdeling en planning bedacht.
+In de ochtend krijgen we een workshop over CSS basics over transform & transition. Daarna zijn we aan de slag gegaan met onze squadpage. We hebben een verdeling en planning bedacht. We hebben na de les nog even samen gezeten om de code samen te voegen.
 
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/fb5048ec-fc54-45d6-abba-7694e6fac8a3">
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 06 46" src="https://github.com/user-attachments/assets/7f43d1a0-34a3-4aba-8af7-9587f2b0c635">
