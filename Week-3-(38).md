@@ -46,6 +46,8 @@ Linkje naar de samengevoegde HTML code: https://github.com/julia-stevens/your-tr
 <br>
 Linkje naar de samengevoegde CSS code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/styles/styles.css
 
+<img width="200" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/99db01af-87c8-48af-88ab-fad607f64a64">
+
 * Schrijf 3 vragen op.
 1. Wat is in het vervolg handig om te weten als je code gaat samenvoegen?
 2. Kan je ook live samenwerken in Visual Studio Code?
