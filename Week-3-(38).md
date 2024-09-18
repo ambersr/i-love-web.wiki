@@ -27,30 +27,34 @@ In de ochtend hebben we een workshop over CSS basics - transform & transition ge
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 14" src="https://github.com/user-attachments/assets/2cb60b51-c0aa-4f68-9279-4808eae4b866">
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Wat is precies het verschil tussen transform en transition?
+2. Welke waardes en properties heb je allemaal?
+3. Werkt transform en transition ook met grid?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
+Uitleg over transform en transition:
+https://thoughtbot.com/blog/transitions-and-transforms
 #  
 
 ### Dag 17 (18 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+In de ochtend hebben we een korte uitleg gekregen van Koop over de wrap up van de squad page. Hierna zijn we aan de slag gegaan met het samenvoegen van alle code. Helaas ging dit niet zoals we gehoopt hadden. Heel veel code overschreef elkaar. Hierdoor was de hele pagina uiteengevallen. Julia en ik hebben de hele ochtend gekeken waar alle fouten zitten. Het meeste hebben we gelukkig kunnen fixen in de ochtend. We hebben afgesproken dat Julia in de middag de code verder naloopt, ik maak alvast een readme aan vul dit zoveel mogelijk al met content en Clarice gaat kijken of ze nog een leuke animatie van eend kan toevoegen. Ook heb ik aan het eind van de dag nog mijn wiki opgemaakt.
+
+Linkje naar de samengevoegde HTML code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/index.html#L1-L636
+<br>
+Linkje naar de samengevoegde CSS code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/styles/styles.css
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Wat is in het vervolg handig om te weten als je code gaat samenvoegen?
+2. Kan je ook live samenwerken in Visual Studio Code?
+3. Met hoeveel mensen kan max. samenwerken in de code?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
+Hoe samen werken in Visual Studio Code:
+https://www.sharevalue.nl/blogs/makkelijker-samenwerken-voor-developers-met-visual-studio-live-share
 #  
 
 ### Dag 18 (19 september 2024)
