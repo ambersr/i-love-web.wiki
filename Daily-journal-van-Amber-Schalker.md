@@ -21,10 +21,10 @@ Daarnaast werk ik bij het bedrijf: <em><b>[PurpleBird](https://purplebird.nl/)<b
 * Gitaar spelen 🎸
 
 ## Eigenschappen/kwaliteiten ✨
-* Nauwkeurig (oog voor detail)
-* Communicatie (communicatie is key)
-* Creatief (thinking out of the box)
-* Empathisch (inlevingsvermogen)
+* Nauwkeurig (oog voor detail) 👀
+* Communicatie (communicatie is key) 🗝️
+* Creatief (thinking out of the box) ✨
+* Empathisch (inlevingsvermogen) 🫶🏼
 
 ## Belangrijke linkjes 🔗
 * Visite kaartje: https://ambersr.github.io/your-tribe-profile-card/
