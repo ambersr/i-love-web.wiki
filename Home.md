@@ -1,1 +1,1 @@
-Welcome to the i-love-web wiki!
+# Daily journal van Amber Schalker
