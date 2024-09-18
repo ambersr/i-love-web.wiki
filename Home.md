@@ -5,7 +5,7 @@ Hi! Welkom bij mijn daily journal. Hier ga ik dagelijks bijhouden welke werkzaam
 ## Inhoudsopgave
 * [Wie ben ik 👩🏼‍💻](#wie-ben-ik)
 * [Mijn bezigheden 📚](#mijn-bezigheden)
-* [Eigenschappen/kwaliteiten ✨](#eigenschappen/kwaliteiten)
+* [Eigenschappen/kwaliteiten ✨](#eigenschappen/kwaliteiten-)
 * [Belangrijke linkjes 🔗](#belangrijke-linkjes)
 
 ## Wie ben ik 👩🏼‍💻
