@@ -1,4 +1,4 @@
-# Welkom bij mijn daily journal
+# Daily Journal van Amber Schalker
 
 Hi! Welkom bij mijn daily journal. Hier ga ik dagelijks bijhouden welke werkzaamheden ik elke dag heb uitgevoerd, wat ik geleerd heb en waar ik tegen aan loop. Daarnaast houd ik hier ook het proces bij van projecten doormiddel van schetsen, ontwerpen of linkjes naar bepaalde code. 
 
