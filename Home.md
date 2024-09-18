@@ -1,1 +1,0 @@
-# Daily journal van Amber Schalker
