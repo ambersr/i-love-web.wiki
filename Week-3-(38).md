@@ -62,17 +62,19 @@ https://www.sharevalue.nl/blogs/makkelijker-samenwerken-voor-developers-met-visu
 ### Dag 18 (19 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+Voor vandaag was het doel om de laatste punten te fixen, de code op te schonen en testen. Dit is gelukt! We hadden helaas wat struggles met de carousel en een paar responsive punten. Dit hebben we in 2 uurtjes kunnen fixen. Daarna hebben we alle code nagelopen en overbodige code eruit gehaald en opgeschoond. Deze code hebben in de [Validator](https://validator.w3.org/nu/?doc=https%3A%2F%2Fjulia-stevens.github.io%2Fyour-tribe-profile-card%2F) en in verschillende browsers getest. Gelukkig waren er bijna geen errors te vinden dus dit hebben we gauw kunnen oplossen.
+
+<img width="350" alt="Scherm­afbeelding 2024-09-19 om 15 21 57" src="https://github.com/user-attachments/assets/18d14afa-0d40-4444-8a00-66bbfe58a010">
 
 * Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+1. Hoe zorg je ervoor dat een carousel goed responsive werkt?
+2. Waarom geeft de validator aan dat de property translate niet geldig is?
+3. Wat zijn de meest gekozen schermgroottes?
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
+Linkje naar hoe een goede readme in elkaar zit:
+https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
 #  
 
 ### Dag 19 (20 september 2024)
