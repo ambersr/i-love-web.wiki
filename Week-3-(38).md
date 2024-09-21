@@ -83,7 +83,7 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 
 Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/54d01455-8899-4bba-9d6c-a148097247e3">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/54d01455-8899-4bba-9d6c-a148097247e3">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/cd2f04e6-bcc8-47ac-9b95-365409fcdf83">
 
 * Schrijf 3 vragen op.
