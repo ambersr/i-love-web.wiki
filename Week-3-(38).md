@@ -25,6 +25,7 @@ In de ochtend hebben we een workshop over CSS basics - transform & transition ge
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/fb5048ec-fc54-45d6-abba-7694e6fac8a3">
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 06 46" src="https://github.com/user-attachments/assets/7f43d1a0-34a3-4aba-8af7-9587f2b0c635">
 <img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 14" src="https://github.com/user-attachments/assets/2cb60b51-c0aa-4f68-9279-4808eae4b866">
+<img width="300" alt="Scherm­afbeelding 2024-09-21 om 14 09 46" src="https://github.com/user-attachments/assets/6cd0ef45-98f3-4e2b-88d8-919148a31366">
 
 * Schrijf 3 vragen op.
 1. Wat is precies het verschil tussen transform en transition?
