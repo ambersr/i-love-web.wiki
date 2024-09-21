@@ -83,6 +83,8 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 
 Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/54d01455-8899-4bba-9d6c-a148097247e3">
+
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
 2. Hoe werk je met meerdere mensen in 1 html bestand?
