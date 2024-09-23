@@ -1,21 +1,17 @@
 ### Dag 15 (16 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-In de ochtend hebben we een korte workshop over Figma gehad van Koop. Daarna hebben we gekeken naar onze individuele ontwerpen van onze squadpage in Figma. We hebben al onze ideëen samengevoegd tot 1 versie. 
+Vanochtend hebben we een introductie gekregen over de opdracht van de nieuwe sprint. We gaan voo
 
-Linkje naar het Figma bestand: https://www.figma.com/design/ID0gXOfa6vxaMRj2leorYf/Squad-Page-Wireframes---de-Eendtjes?node-id=0-1&t=3IJ9GVyAA4bjPmqy-1
-
-<img width="393" alt="Scherm­afbeelding 2024-09-16 om 18 36 13" src="https://github.com/user-attachments/assets/b88e7326-059d-443f-ab54-7bcc4ab8b875">
-
-* Schrijf 3 vragen op.
-1. Hoe werk met 3 personen samen in 1 HTML/CSS bestand?
-2. Wat is zijn belangrijke programma's om samen te werken als frontender?
-3. Wat is een goede grid die ik kan aanhouden voor frames in Figma?
+3 dingen wat ik geleerd heb: 
+- Hoe een eerste klant gesprek in zijn werk gaat
+- Hoe je debrieving moet schrijven
+- Hoe je 
 
 * Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar grid figma:
+1. Linkje naar grid figma:
 https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-grids-with-grids-columns-and-rows
+2.
 
 ### Dag 16 (17 september 2024)
 * Wat heb ik vandaag gedaan? 
