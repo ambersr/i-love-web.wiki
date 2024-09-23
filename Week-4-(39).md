@@ -13,6 +13,9 @@ Vragen die je kan stellen bij je eerste kennismakingsgesprek:
 https://www.agency6.nl/website-laten-maken/100-vragen-die-je-moet-stellen-bij-het-ontwikkelen-van-een-website/
 
 <img width="400" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/3bf8ecc9-9aae-4216-bb0f-55ee94dccce4">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c28389d4-8a09-407d-aa60-29577c82fd38">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/99e90bf8-2f1f-49bd-b2f6-3313968fda2f">
+
 
 ### Dag 16 (17 september 2024)
 * Wat heb ik vandaag gedaan? 
