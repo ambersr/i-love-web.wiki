@@ -81,18 +81,14 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 ### Dag 19 (20 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+In de ochtend hebben we een workshop gekregen over retrospect gekregen. We hebben geschetst en over het verloop van sprint 1. (zie tekening). Rond 13:00 hadden we de expo waarin we onze squadpage mochten presenteren. Onze squadpage had behoorlijk wat stemmen gekregen dus daar ben ik heel trots op!
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/54d01455-8899-4bba-9d6c-a148097247e3">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/cd2f04e6-bcc8-47ac-9b95-365409fcdf83">
-
-* Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/5d910328-7995-49e5-b5ca-cfafed9d2d39">
 
 * Dit wil ik nog uitzoeken of lezen..
 
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
+Informatie over een retrospect:
+https://agilescrumgroup.nl/retrospective-vormen-ideeen-voorbeelden/
 #   
