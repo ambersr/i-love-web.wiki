@@ -1,17 +1,18 @@
 ### Dag 15 (16 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vanochtend hebben we een introductie gekregen over de opdracht van de nieuwe sprint. We gaan voo
+Vanochtend hebben we een introductie gekregen over de opdracht van de nieuwe sprint. We moesten een opdrachtgever kiezen, ik heb gekozen van Bieb in Bloei. Dit is een sociale groene ontmoetingsplek waar plantenliefhebbers bij elkaar komen om actief deel te nemen aan vergroening van de omgeving van Amsterdam Oost. Hiervoor moeten we een platform maken. We zijn begonnen met het maken van een mindmap over Bieb in Bloei. Rond 11 uur hadden we onze eerste kennismakingsgesprek met de opdrachtgever: Mariska. Zij heeft uitgelegd wat de opdracht is. Aan de hand van dit gesprek hebben we een debrief geschreven en verstuurd naar de klant. 
 
 3 dingen wat ik geleerd heb: 
-- Hoe een eerste klant gesprek in zijn werk gaat
-- Hoe je debrieving moet schrijven
-- Hoe je 
+- Hoe een eerste klant kennismakingsgesprek in zijn werk gaat.
+- Hoe je een debrief moet schrijven.
+- Vragen die belangrijk zijn bij zo'n eerste kennismakingsgesprek met de klant.
 
 * Dit wil ik nog uitzoeken of lezen..
-1. Linkje naar grid figma:
-https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-grids-with-grids-columns-and-rows
-2.
+Vragen die je kan stellen bij je eerste kennismakingsgesprek:
+https://www.agency6.nl/website-laten-maken/100-vragen-die-je-moet-stellen-bij-het-ontwikkelen-van-een-website/
+
+<img width="400" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/3bf8ecc9-9aae-4216-bb0f-55ee94dccce4">
 
 ### Dag 16 (17 september 2024)
 * Wat heb ik vandaag gedaan? 
