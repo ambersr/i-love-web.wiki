@@ -16,31 +16,10 @@ https://www.agency6.nl/website-laten-maken/100-vragen-die-je-moet-stellen-bij-he
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/c28389d4-8a09-407d-aa60-29577c82fd38">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/99e90bf8-2f1f-49bd-b2f6-3313968fda2f">
 
-
-### Dag 16 (17 september 2024)
-* Wat heb ik vandaag gedaan? 
-
-In de ochtend hebben we een workshop over CSS basics - transform & transition gekregen van Sanne. Daarna zijn we aan de slag gegaan met onze squadpage. Op het whiteboard hebben we de opbouw van de pagina verdeeld. Na de les hebben we nog even gezeten om de te overleggen hoe we de code gaan samenvoegen en wat de taakverdelingen zijn. Eerst hebben we code samengevoegd en daarna hebben we gekeken wat er nog gedaan moet worden en wie welke taak op zich gaat nemen. Dit hebben we overzichtelijk opgeschreven.
-
-<img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/fb5048ec-fc54-45d6-abba-7694e6fac8a3">
-<img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 06 46" src="https://github.com/user-attachments/assets/7f43d1a0-34a3-4aba-8af7-9587f2b0c635">
-<img width="300" alt="Scherm­afbeelding 2024-09-17 om 13 03 14" src="https://github.com/user-attachments/assets/2cb60b51-c0aa-4f68-9279-4808eae4b866">
-
-* Schrijf 3 vragen op.
-1. Wat is precies het verschil tussen transform en transition?
-2. Welke waardes en properties heb je allemaal?
-3. Werkt transform en transition ook met grid?
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Uitleg over transform en transition:
-https://thoughtbot.com/blog/transitions-and-transforms
-#  
-
 ### Dag 17 (18 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-In de ochtend hebben we een korte uitleg gekregen van Koop over de wrap up van de squad page. Hierna zijn we aan de slag gegaan met het samenvoegen van alle code. Helaas ging dit niet zoals we gehoopt hadden. Heel veel code overschreef elkaar. Hierdoor was de hele pagina uiteengevallen. Julia en ik hebben de hele ochtend gekeken waar alle fouten zitten. Het meeste hebben we gelukkig kunnen fixen in de ochtend. We hebben afgesproken dat Julia in de middag de code verder naloopt, ik maak alvast een readme aan vul dit zoveel mogelijk al met content en Clarice gaat kijken of ze nog een leuke animatie van eend kan toevoegen. Ook heb ik aan het eind van de dag nog mijn wiki opgemaakt.
+In de ochtend hebben hebben we uitleg gekregen over schetsen van Koop. 
 
 Linkje naar de samengevoegde HTML code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/index.html#L1-L636
 <br>
