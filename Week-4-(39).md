@@ -19,13 +19,12 @@ https://www.agency6.nl/website-laten-maken/100-vragen-die-je-moet-stellen-bij-he
 ### Dag 17 (18 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-In de ochtend hebben hebben we uitleg gekregen over schetsen van Koop. 
+In de ochtend hebben hebben we een workshop over prototyping gekregen van Koop. Ook hebben kennisgemaakt met onze mentor. Hij gaat ons begeleiden, geeft feedback en helpt ons met onze vragen. Ik ben vandaag begonnen met het maken van schetsen van de Geveltuin pagina. Ook heb ik al een begin gemaakt aan de high fi ontwerp in Figma.
 
-Linkje naar de samengevoegde HTML code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/index.html#L1-L636
-<br>
-Linkje naar de samengevoegde CSS code: https://github.com/julia-stevens/your-tribe-squad-page/blob/ca53d1faa06217a75613aa85041d335bb939290b/styles/styles.css
+Linkje naar het Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/FDND-projecten?node-id=62-2115&t=iwV1nEF2ONo84DWt-1 
 
-<img width="200" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/99db01af-87c8-48af-88ab-fad607f64a64">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/8a857118-b8d6-4045-8ac1-afb0f33903f5">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/60918197-a378-40f6-b711-15fb75e2c837">
 
 * Schrijf 3 vragen op.
 1. Wat is in het vervolg handig om te weten als je code gaat samenvoegen?
@@ -41,7 +40,8 @@ https://www.sharevalue.nl/blogs/makkelijker-samenwerken-voor-developers-met-visu
 ### Dag 18 (19 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Voor vandaag was het doel om de laatste punten te fixen, de code op te schonen en testen. Dit is gelukt! We hadden helaas wat struggles met de carousel en een paar responsive punten. Dit hebben we in 2 uurtjes kunnen fixen. Daarna hebben we alle code nagelopen en overbodige code eruit gehaald en opgeschoond. Deze code hebben in de [Validator](https://validator.w3.org/nu/?doc=https%3A%2F%2Fjulia-stevens.github.io%2Fyour-tribe-profile-card%2F) en in verschillende browsers getest. Gelukkig waren er bijna geen errors te vinden dus dit hebben we gauw kunnen oplossen.
+
+Linkje naar het Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/FDND-projecten?node-id=62-2115&t=iwV1nEF2ONo84DWt-1 
 
 <img width="350" alt="Scherm­afbeelding 2024-09-19 om 15 21 57" src="https://github.com/user-attachments/assets/18d14afa-0d40-4444-8a00-66bbfe58a010">
 
