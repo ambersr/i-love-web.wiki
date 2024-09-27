@@ -59,7 +59,7 @@ https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-f
 ### Dag 19 (20 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben heb ik een workshop gehad over mediaquery's van Dorien. Dit is handig want dit kan ik toevoegen in de code van mijn squadpage. Na de uitleg ben ik mijn breakdown schets van gister verder gaan uitwerken en mijn code in css verder stijlen.
+Vandaag hebben
 
 * Schrijf 3 vragen op.
 1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
