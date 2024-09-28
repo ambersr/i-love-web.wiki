@@ -13,8 +13,8 @@ Vragen die je kan stellen bij je eerste kennismakingsgesprek:
 https://www.agency6.nl/website-laten-maken/100-vragen-die-je-moet-stellen-bij-het-ontwikkelen-van-een-website/
 
 <img width="400" alt="Scherm­afbeelding 2024-09-17 om 13 03 22" src="https://github.com/user-attachments/assets/3bf8ecc9-9aae-4216-bb0f-55ee94dccce4">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/c28389d4-8a09-407d-aa60-29577c82fd38">
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/99e90bf8-2f1f-49bd-b2f6-3313968fda2f">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c28389d4-8a09-407d-aa60-29577c82fd38">
 
 ### Dag 17 (18 september 2024)
 * Wat heb ik vandaag gedaan? 
@@ -25,49 +25,30 @@ Linkje naar het Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/8a857118-b8d6-4045-8ac1-afb0f33903f5">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/60918197-a378-40f6-b711-15fb75e2c837">
-
-* Schrijf 3 vragen op.
-1. Wat is in het vervolg handig om te weten als je code gaat samenvoegen?
-2. Kan je ook live samenwerken in Visual Studio Code?
-3. Met hoeveel mensen kan max. samenwerken in de code?
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Hoe samen werken in Visual Studio Code:
-https://www.sharevalue.nl/blogs/makkelijker-samenwerken-voor-developers-met-visual-studio-live-share
 #  
 
 ### Dag 18 (19 september 2024)
 * Wat heb ik vandaag gedaan? 
 
+Vandaag ben ik bezig geweest met het verder uitwerken van mijn schetsen in Figma. Ik heb de mascotte Harry op verschillende plekken verwerkt in het ontwerp. Ook heb ik geprobeerd doormiddel van het overlappen van elementen een speels effect te creëeren op de pagina. De overlappende elementen zorgen er ook voor dat gebruikers het idee hebben dat ze verder kunnen scrollen. Aan de hand van het design heb ik een breakdown schets gemaakt waarin ik heb aangegeven welke elementen ik wil gaan gebruiken in mijn HTML code. Hierna heb ik mijn eerste opzet code in HTML gezet (zie commit). Deze code heb semantisch opgebouwd en gevalideerd (zie afbeelding).
 
-Linkje naar het Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/FDND-projecten?node-id=62-2115&t=iwV1nEF2ONo84DWt-1 
+Linkje naar Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/FDND-projecten?node-id=62-2304&t=5PNDDUMVCjG4DIYr-1
 
-<img width="350" alt="Scherm­afbeelding 2024-09-19 om 15 21 57" src="https://github.com/user-attachments/assets/18d14afa-0d40-4444-8a00-66bbfe58a010">
+- <img width="400" alt="image" src="https://github.com/user-attachments/assets/2292a856-731a-4038-8cfb-1462f9789a35">  <img width="220" alt="image" src="https://github.com/user-attachments/assets/e25fb555-6b52-4c55-930b-8e25c117a3ae"><img width="434" alt="image" src="https://github.com/user-attachments/assets/e275428c-3d3a-489b-bd04-708270b64442">
 
-* Schrijf 3 vragen op.
-1. Hoe zorg je ervoor dat een carousel goed responsive werkt?
-2. Waarom geeft de validator aan dat de property translate niet geldig is?
-3. Wat zijn de meest gekozen schermgroottes?
+Commit: b4c4fd4bf71af4b5aa6f641a76801a02721f3049
 
-* Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar hoe een goede readme in elkaar zit:
-https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes
+<img width="548" alt="Scherm­afbeelding 2024-09-26 om 20 27 25" src="https://github.com/user-attachments/assets/5aac835d-f0eb-44a0-9091-0abec6c27a24">
 #  
 
 ### Dag 19 (20 september 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben
+Vandaag zijn we bezig geweest met de code/design review. We hebben in duo's 4 andere duo's moeten reviewen. Ook heb ik gelijk de issues die bij mijn website zijn aangemaakt opgelost en verwerkt.
 
-* Schrijf 3 vragen op.
-1. Wat is het verschil tussen de CSS layout-technieken Flexbox en Grid, en in welke situaties zou je elk gebruiken?
-2. Hoe werk je met meerdere mensen in 1 html bestand?
-3. Hoe codeer je een sticky navigatie?
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar hoe je een sticky navigatie balk maakt met HTML en CSS:
-https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
-#   
+Zie volgende commmits:
+- dd4a55d71675aed47c03ef98dd8c5ed6e52de026
+- f34cdc0208d92c7c9e394d3f1bd333ca503408c0
+- a967dfb43aa3cd9d288daa470920b66f26195113
+- ffb47a2c8798edb6b33faf680e0713ef843369ac
+- 25f419f51dbff1113eb330a27b25b0ccb1fb375b
