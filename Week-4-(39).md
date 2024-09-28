@@ -36,7 +36,7 @@ Linkje naar Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/F
 
 - <img width="400" alt="image" src="https://github.com/user-attachments/assets/2292a856-731a-4038-8cfb-1462f9789a35">  <img width="220" alt="image" src="https://github.com/user-attachments/assets/e25fb555-6b52-4c55-930b-8e25c117a3ae"><img width="434" alt="image" src="https://github.com/user-attachments/assets/e275428c-3d3a-489b-bd04-708270b64442">
 
-Commit: b4c4fd4bf71af4b5aa6f641a76801a02721f3049
+Commit: https://github.com/ambersr/the-client-website/commit/b4c4fd4bf71af4b5aa6f641a76801a02721f3049
 
 <img width="548" alt="Scherm­afbeelding 2024-09-26 om 20 27 25" src="https://github.com/user-attachments/assets/5aac835d-f0eb-44a0-9091-0abec6c27a24">
 #  
@@ -47,8 +47,9 @@ Commit: b4c4fd4bf71af4b5aa6f641a76801a02721f3049
 Vandaag zijn we bezig geweest met de code/design review. We hebben in duo's 4 andere duo's moeten reviewen. Ook heb ik gelijk de issues die bij mijn website zijn aangemaakt opgelost en verwerkt.
 
 Zie volgende commmits:
-- dd4a55d71675aed47c03ef98dd8c5ed6e52de026
-- f34cdc0208d92c7c9e394d3f1bd333ca503408c0
-- a967dfb43aa3cd9d288daa470920b66f26195113
-- ffb47a2c8798edb6b33faf680e0713ef843369ac
-- 25f419f51dbff1113eb330a27b25b0ccb1fb375b
+
+- https://github.com/ambersr/the-client-website/commit/dd4a55d71675aed47c03ef98dd8c5ed6e52de026
+- https://github.com/ambersr/the-client-website/commit/f34cdc0208d92c7c9e394d3f1bd333ca503408c0
+- https://github.com/ambersr/the-client-website/commit/a967dfb43aa3cd9d288daa470920b66f26195113
+- https://github.com/ambersr/the-client-website/commit/ffb47a2c8798edb6b33faf680e0713ef843369ac
+- https://github.com/ambersr/the-client-website/commit/25f419f51dbff1113eb330a27b25b0ccb1fb375b
