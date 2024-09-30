@@ -12,13 +12,9 @@ Linkje naar alle issues in de repo waar alle layouts staan: https://github.com/a
 2. Wat Flow layout inhoudt.
 3. Wat multi column layout inhoudt en waar je het voor gebruikt.
 
-Welke layout modus heb je nodig voor je opdracht (Bieb in Bloei):
-Ik ga gebruik maken van Flexbox en denk ik ook Grid.
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Korte uitleg met wanneer je Ul, Ol en Dl gebruikt in de code.
-http://www.homepage-maken.nl/htmlcursus/les6.php
+* Welke layout modus heb je nodig voor je opdracht (Bieb in Bloei):
+<br>
+In mijn design kan ik zowel flexbox of grid gebruiken. Ik ga voornamelijk flexbox gebruiken omdat ik dit persoonlijk makkelijker vind in mijn layout.
 
 #  
 
