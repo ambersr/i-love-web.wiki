@@ -1,14 +1,19 @@
-### Dag 1 (2 september 2024)
+### Dag 26 (30 september 2024)
 * Wat heb ik vandaag gedaan?
 
-Vandaag was de eerste kennismaking/introductie met mijn klas. We hebben onze eerste opdracht uitgelegd gekregen, een eigen visite kaartje coderen. Daarbij kwam het installeren van een aantal programma's waaronder: Visual Studio Code en Github. We hebben uitgelegd gekregen hoe we onze code kunnen forken en clonen in onze eigen Github.
+In de ochtend hebben we een workshop gekregen over verschillende CSS layouts. Daarna zijn we aan de slag gegaan met het oefenen van de verschillende layouts. 
 
-<img src="https://github.com/user-attachments/assets/dd9b1597-5caa-408a-bee4-b4dadb73efae" width="300">
+Linkje naar alle issues in de repo waar alle layouts staan: https://github.com/ambersr/layout-in-css/issues
 
-* Schrijf 3 vragen op.
-1. Als je de code update wordt dit dan ook gelijk geüpdate in Github?
-2. Moet je voor een flip kaart CSS gebruiken?
-3. Gebruik ik de juiste properties?
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9d500a02-3291-445f-bcc0-9b69ebd78853">
+
+* Noem 3 dingen die je vandaag geleerd hebt over Layout modes:
+1. Ik heb geleerd hoeveel verschillende manieren er zijn van CSS layouts.
+2. Wat Flow layout inhoudt.
+3. Wat multi column layout inhoudt en waar je het voor gebruikt.
+
+Welke layout modus heb je nodig voor je opdracht (Bieb in Bloei):
+Ik ga gebruik maken van Flexbox en denk ik ook Grid.
 
 * Dit wil ik nog uitzoeken of lezen..
 
