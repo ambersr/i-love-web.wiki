@@ -21,7 +21,7 @@ In mijn design kan ik zowel flexbox of grid gebruiken. Ik ga voornamelijk flexbo
 ### Dag 28 (1 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we onze eerste hoorcollege gekregen. We hebben een hele leerzame uitleg gekregen van Justus waarin hij inging op de basis van HTML, CSS en Javascript. We hebben geleerd wat properties zijn en hoe je deze linkt in de CSS. Daarnaast ben ik bezig geweest met het schetsen van mijn visitekaartje. Ik kwam op het idee om een voor en achterkant te maken en deze te laten switchen doormiddel van een flipkaart of een switch knop.
+Vanochtend hebben we een workshop gekregen over leesbaarheid & typografie. Hierin kwam de font-size, line-height en de regellengte naar voren. Na de workshop
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/14bff11e-ab0b-414c-9223-ceb43f795ac9">
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/35806796-b058-47ec-8b30-f46baa26963a">
