@@ -21,47 +21,28 @@ In mijn design kan ik zowel flexbox of grid gebruiken. Ik ga voornamelijk flexbo
 ### Dag 28 (1 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vanochtend hebben we een workshop gekregen over leesbaarheid & typografie. Hierin kwam de font-size, line-height en de regellengte naar voren. Na de workshop
+Vanochtend hebben we een workshop gekregen over leesbaarheid & typografie. Hierin kwam de font-size, line-height en de regellengte naar voren. Na de workshop ben ik verder gaan werken aan de Bieb in Bloei pagina (zie commits).
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/14bff11e-ab0b-414c-9223-ceb43f795ac9">
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/35806796-b058-47ec-8b30-f46baa26963a">
-<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 03 00" src="https://github.com/user-attachments/assets/428c9d8b-628c-4ef5-9a2e-2fae54408115">
-<img width="300" alt="Scherm­afbeelding 2024-09-16 om 17 04 35" src="https://github.com/user-attachments/assets/5f66c6c8-f2e1-4ef0-aaf1-17a56c217073">
+Navbar mobile first gemaakt: [c854290aaf4bc32d87b62012ba93eaf624a60676](https://github.com/ambersr/the-client-website/commit/c854290aaf4bc32d87b62012ba93eaf624a60676)
+<br>
+'Waarom meedoen' responsive gemaakt: https://github.com/ambersr/the-client-website/commit/398bf919f3803348ed92544587425603296f6fb3 
 
+* Welke CSS feature over typografie ga ik onderzoeken (Em, Vi, Clamp? Iets anders?
 
-* Schrijf 3 vragen op.
-1. Hoe wil ik mijn kaartje uitbreiden of laten switchen?
-2. Welke code moet ik hiervoor gebruiken? (CSS en/of Javascript)
-3. Hoe voeg je een font toe aan de CSS?
+Ik heb Clamp onderzocht. Deze CSS feature heb ik ook gelijk in mijn Bieb in Bloei pagina gebruikt. Dit is namelijk erg handig voor de responsive van lettertypes! 
+Handig linkje: https://css-clamp-generator.com/
 
-* Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar de switch button:<br>
-https://www.w3schools.com/howto/howto_css_switch.asp <br>
-https://codepen.io/mn8809/pen/OPmYxy <br>
-https://stackoverflow.com/questions/59250799/flipping-a-card-triggered-by-button <br>
-https://www.sliderrevolution.com/resources/css-flip-cards/
+* Schrijf op wat je nu gaat doen voor de opdracht.
+Deze CSS feature die heb ik onderzocht heb ik gelijk toegepast in de code van Bieb in Bloei. Dit is namelijk erg handig voor de responsive van lettertypes! Ook heb ik de fontsizes gefinetuned!
 
 #  
 
 ### Dag 29 (2 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben ik bezig geweest met het maken van een breakdown schets. Dit is een schets waarin ik aangeef welke properties ik wil gebruiken in de HTML en welke CSS styling ik aan de properties wil geven. Ik heb het design dat ik gister in Figma heb ontworpen goed uitgetekend op papier. 
+Vandaag ben ik bezig geweest met het coderen van de Bieb in Bloei website. Ik ben bezig geweest met het aanmeldformulier en het contact informatieblok. 
 
-Linkje naar Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/Visitekaartje-van-Amber-Schalker?node-id=0-1&t=bwLNnCoYvXnQFFtD-1
-
-<img width="400" alt="Scherm­afbeelding 2024-09-04 om 17 22 44" src="https://github.com/user-attachments/assets/0d1eee10-5dcb-436d-ada4-80af0ad80c65">
-
-* Schrijf 3 vragen op.
-1. Hoe maak ik een flip kaart?
-2. Moet je voor een flip kaart CSS gebruiken?
-3. Gebruik ik de juiste properties?
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
-https://www.w3schools.com/howto/howto_css_flip_card.asp
+Commit van vandaag: [7d97df0d87a78cf07af157a168719c2c9332e960 ](https://github.com/ambersr/the-client-website/commit/7d97df0d87a78cf07af157a168719c2c9332e960)
 
 # 
 
