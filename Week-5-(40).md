@@ -33,6 +33,7 @@ Ik heb Clamp onderzocht. Deze CSS feature heb ik ook gelijk in mijn Bieb in Bloe
 Handig linkje: https://css-clamp-generator.com/
 
 * Schrijf op wat je nu gaat doen voor de opdracht.
+
 Deze CSS feature die heb ik onderzocht heb ik gelijk toegepast in de code van Bieb in Bloei. Dit is namelijk erg handig voor de responsive van lettertypes! Ook heb ik de fontsizes gefinetuned!
 
 #  
