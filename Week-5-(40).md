@@ -18,7 +18,7 @@ In mijn design kan ik zowel flexbox of grid gebruiken. Ik ga voornamelijk flexbo
 
 #  
 
-### Dag 28 (1 oktober 2024)
+### Dag 28 (2 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vanochtend hebben we een workshop gekregen over leesbaarheid & typografie. Hierin kwam de font-size, line-height en de regellengte naar voren. Na de workshop ben ik verder gaan werken aan de Bieb in Bloei pagina (zie commits).
@@ -38,7 +38,7 @@ Deze CSS feature die heb ik onderzocht heb ik gelijk toegepast in de code van Bi
 
 #  
 
-### Dag 29 (2 oktober 2024)
+### Dag 29 (3 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag ben ik bezig geweest met het coderen van de Bieb in Bloei website. Ik ben bezig geweest met het aanmeldformulier en het contact informatieblok. 
@@ -47,14 +47,14 @@ Commit van vandaag: [7d97df0d87a78cf07af157a168719c2c9332e960 ](https://github.c
 
 # 
 
-### Dag 30 (3 oktober 2024)
+### Dag 30 (4 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we een introductie gekregen over over JavaScript. Hierin hebben we meer duidelijkheid gekregen over hoe je Javascript gebruikt en wat de functie is. Ook ben ik weer aan de slag gegaan met mijn visitekaartje. Ik heb een switch button erin gezet met behulp van Javascript code.
+Vandaag hebben we een code/design review gehad. Ik heb van 2 personen feedback gekregen. Deze heb ik gelijk opgelost. (zie issues)
 
-Linkje naar visitekaartje: https://ambersr.github.io/your-tribe-profile-card/
+1. Issue van Marcin & Jules: https://github.com/ambersr/the-client-website/issues/17 
+2. Issue van Halima: https://github.com/ambersr/the-client-website/issues/16
 
-Linkje naar javascript code: https://github.com/ambersr/your-tribe-profile-card/blob/2dc1687b10244bbafecfad5aef7c4d484fdc3e81/scripts/script.js#L1-L17
 
 * Schrijf 3 vragen op.
 1. Wat betekenen alle Javascript elementen?
