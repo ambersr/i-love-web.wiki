@@ -54,16 +54,3 @@ Vandaag hebben we een code/design review gehad. Ik heb van 2 personen feedback g
 
 1. Issue van Marcin & Jules: https://github.com/ambersr/the-client-website/issues/17 
 2. Issue van Halima: https://github.com/ambersr/the-client-website/issues/16
-
-
-* Schrijf 3 vragen op.
-1. Wat betekenen alle Javascript elementen?
-2. Welke functies zijn er te gebruiken?
-3. Hoe doe ik een toggle switch button linken met JavaScript zodat het kaartje switched?
-
-* Dit wil ik nog uitzoeken of lezen..
-
-Linkje naar hoe ik makkelijk een flip kaart kan maken met HTML en CSS
-https://www.w3schools.com/howto/howto_css_flip_card.asp
-
-#  
