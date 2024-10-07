@@ -1,24 +1,20 @@
 ### Dag 36 (7 oktober 2024)
+
 * Beschrijf de 3 code conventies van vandaag in je Learning Journal.
+
+1. Geef je HTML ademruimte.
+2. Zet de CSS selectors in dezelfde volgorde als HTML.
+3. Nest je media queries.
 
 * Schrijf 2 punten op waarmee je de leesbaarheid van HTML en CSS kan verbeteren.
 
+1. Zorg ervoor dat de HTML en CSS elementen op de juiste manier ingesprongen zijn.
+2. Maak gebruik van HTML semantieke elemten zoals header, main enz.. i.p.v een div.
+
 * Schrijf of welke conventie je vanaf nu gaat overnemen in je eigen code.
+In mijn eigen code had ik al gebruik gemaakt semantieke elementen en de code op de juiste manier laten in springen. Maar zoals het nesten van media queries en gebruik maken van witruimte in mijn code ga/heb ik overgenomen in mijn code. 
 
-In de ochtend hebben we een workshop gekregen over verschillende CSS layouts. Daarna zijn we aan de slag gegaan met het oefenen van de verschillende layouts. 
-
-Linkje naar alle issues in de repo waar alle layouts staan: https://github.com/ambersr/layout-in-css/issues
-
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/9d500a02-3291-445f-bcc0-9b69ebd78853">
-
-* Noem 3 dingen die je vandaag geleerd hebt over Layout modes:
-1. Ik heb geleerd hoeveel verschillende manieren er zijn van CSS layouts.
-2. Wat Flow layout inhoudt.
-3. Wat multi column layout inhoudt en waar je het voor gebruikt.
-
-* Welke layout modus heb je nodig voor je opdracht (Bieb in Bloei):
-<br>
-In mijn design kan ik zowel flexbox of grid gebruiken. Ik ga voornamelijk flexbox gebruiken omdat ik dit persoonlijk makkelijker vind in mijn layout.
+Issue naar commit van de aangepaste code: [#20](https://github.com/ambersr/the-client-website/issues/20)
 
 #  
 
