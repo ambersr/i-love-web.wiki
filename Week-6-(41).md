@@ -1,5 +1,9 @@
 ### Dag 36 (7 oktober 2024)
-* Wat heb ik vandaag gedaan?
+* Beschrijf de 3 code conventies van vandaag in je Learning Journal.
+
+* Schrijf 2 punten op waarmee je de leesbaarheid van HTML en CSS kan verbeteren.
+
+* Schrijf of welke conventie je vanaf nu gaat overnemen in je eigen code.
 
 In de ochtend hebben we een workshop gekregen over verschillende CSS layouts. Daarna zijn we aan de slag gegaan met het oefenen van de verschillende layouts. 
 
