@@ -21,7 +21,8 @@ Issue naar commit van de aangepaste code: [#20](https://github.com/ambersr/the-c
 ### Dag 38 (9 oktober 2024)
 
 * Wat heb ik vandaag gedaan?
-Vandaag ben ik bezig geweest met het met het voorbereiden van de sprint review. Ook heb ik een readME aangemaakt, hierin heb ik verteld wat ik heb gemaakt en hoe ik bepaalde punten heb aangepakt. Daarna ben ik verder gaan werken aan de Geveltuin pagina en probeer ik de laatste punten af te ronden voor sprint review morgen.
+
+Vandaag ben ik bezig geweest met het met het voorbereiden van de sprint review. Ook heb ik een readME aangemaakt, hierin heb ik verteld wat ik heb gemaakt en hoe ik bepaalde punten heb aangepakt. Daarna ben ik verder gaan werken aan de Geveltuin pagina en probeer ik de laatste punten af te ronden voor sprint review van morgen.
 
 * Schrijf 3 leervragen over de stof die je vandaag hebt gekregen.
 1. Hoe schrijf ik een goede readME?
