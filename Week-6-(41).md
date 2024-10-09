@@ -19,22 +19,14 @@ Issue naar commit van de aangepaste code: [#20](https://github.com/ambersr/the-c
 #  
 
 ### Dag 38 (9 oktober 2024)
-* Wat heb ik vandaag gedaan? 
 
-Vanochtend hebben we een workshop gekregen over leesbaarheid & typografie. Hierin kwam de font-size, line-height en de regellengte naar voren. Na de workshop ben ik verder gaan werken aan de Bieb in Bloei pagina (zie commits).
+* Wat heb ik vandaag gedaan?
+Vandaag ben ik bezig geweest met het met het voorbereiden van de sprint review. Ook heb ik een readME aangemaakt, hierin heb ik verteld wat ik heb gemaakt en hoe ik bepaalde punten heb aangepakt. Daarna ben ik verder gaan werken aan de Geveltuin pagina en probeer ik de laatste punten af te ronden voor sprint review morgen.
 
-Navbar mobile first gemaakt: [c854290aaf4bc32d87b62012ba93eaf624a60676](https://github.com/ambersr/the-client-website/commit/c854290aaf4bc32d87b62012ba93eaf624a60676)
-<br>
-'Waarom meedoen' responsive gemaakt: https://github.com/ambersr/the-client-website/commit/398bf919f3803348ed92544587425603296f6fb3 
-
-* Welke CSS feature over typografie ga ik onderzoeken (Em, Vi, Clamp? Iets anders?
-
-Ik heb Clamp onderzocht. Deze CSS feature heb ik ook gelijk in mijn Bieb in Bloei pagina gebruikt. Dit is namelijk erg handig voor de responsive van lettertypes! 
-Handig linkje: https://css-clamp-generator.com/
-
-* Schrijf op wat je nu gaat doen voor de opdracht.
-
-Deze CSS feature die heb ik onderzocht heb ik gelijk toegepast in de code van Bieb in Bloei. Dit is namelijk erg handig voor de responsive van lettertypes! Ook heb ik de fontsizes gefinetuned!
+* Schrijf 3 leervragen over de stof die je vandaag hebt gekregen.
+1. Hoe schrijf ik een goede readME?
+2. Wat zijn belangrijke vragen voor een eerste sprint review?
+3. Hoe werkt position absolute met z-index?
 
 #  
 
