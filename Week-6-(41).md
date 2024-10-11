@@ -45,5 +45,7 @@ Commit van vandaag: [7d97df0d87a78cf07af157a168719c2c9332e960 ](https://github.c
 
 Vandaag hebben we een code/design review gehad. Ik heb van 2 personen feedback gekregen. Deze heb ik gelijk opgelost. (zie issues)
 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c8b81284-a9e0-415f-a67b-62514180eb6d">
+
 1. Issue van Marcin & Jules: https://github.com/ambersr/the-client-website/issues/17 
 2. Issue van Halima: https://github.com/ambersr/the-client-website/issues/16
