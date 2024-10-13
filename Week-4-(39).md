@@ -34,7 +34,10 @@ Vandaag ben ik bezig geweest met het verder uitwerken van mijn schetsen in Figma
 
 Linkje naar Figma bestand: https://www.figma.com/design/DXJVOUapnTVZWHXkFpcr0I/FDND-projecten?node-id=62-2304&t=5PNDDUMVCjG4DIYr-1
 
-- <img width="400" alt="image" src="https://github.com/user-attachments/assets/2292a856-731a-4038-8cfb-1462f9789a35">  <img width="220" alt="image" src="https://github.com/user-attachments/assets/e25fb555-6b52-4c55-930b-8e25c117a3ae"><img width="434" alt="image" src="https://github.com/user-attachments/assets/e275428c-3d3a-489b-bd04-708270b64442">
+- <img width="400" alt="image" src="https://github.com/user-attachments/assets/2292a856-731a-4038-8cfb-1462f9789a35">  <img width="220" alt="image" src="https://github.com/user-attachments/assets/e25fb555-6b52-4c55-930b-8e25c117a3ae">
+
+### Breakdownschets:
+<img width="434" alt="image" src="https://github.com/user-attachments/assets/e275428c-3d3a-489b-bd04-708270b64442">
 
 Commit: https://github.com/ambersr/the-client-website/commit/b4c4fd4bf71af4b5aa6f641a76801a02721f3049
 
