@@ -34,18 +34,15 @@ Vandaag ben ik bezig geweest met het met het voorbereiden van de sprint review. 
 ### Dag 39 (10 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag ben ik bezig geweest met het coderen van de Bieb in Bloei website. Ik ben bezig geweest met het aanmeldformulier en het contact informatieblok. 
+Vandaag heb ik mijn eerste Sprint Review met de opdrachtgever van Bieb in Bloei. In de ochtend heb ik de belangrijkste punten voor mezelf nog even doorlopen en rond 14:00 was het klantgesprek. Tijdens dit gesprek heb ik mijn werk gepresenteerd aan de opdrachtgever. Ze was erg tevreden, ik heb haar zelfs op nieuwe ideeëen gebracht. Ze had als feedback meegegeven dat ik me mag gaan focussen op het animeren van Harry.
 
-Commit van vandaag: [7d97df0d87a78cf07af157a168719c2c9332e960 ](https://github.com/ambersr/the-client-website/commit/7d97df0d87a78cf07af157a168719c2c9332e960)
+Linkje naar de feedback: https://github.com/ambersr/the-client-website/issues/14 
 
 # 
 
 ### Dag 40 (11 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we een code/design review gehad. Ik heb van 2 personen feedback gekregen. Deze heb ik gelijk opgelost. (zie issues)
+Vandaag hebben we teruggekeken op onze eerste sprint met de opdrachtgever. Ik heb via post its de verschillende fases aangegeven. Op deze manier krijg door de kleuren een goed overzicht van hoe mijn proces in de eerste sprint is verlopen en welke fases ik heb doorlopen. Het is het eind van de eerste sprint dus ik heb ook een aantal retrospects geschreven.
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c8b81284-a9e0-415f-a67b-62514180eb6d">
-
-1. Issue van Marcin & Jules: https://github.com/ambersr/the-client-website/issues/17 
-2. Issue van Halima: https://github.com/ambersr/the-client-website/issues/16
