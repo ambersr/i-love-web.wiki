@@ -1,20 +1,15 @@
 ### Dag 41 (14 oktober 2024)
 
-* Beschrijf de 3 code conventies van vandaag in je Learning Journal.
+* Wat heb ik vandaag gedaan?
 
-1. Geef je HTML ademruimte.
-2. Zet de CSS selectors in dezelfde volgorde als HTML.
-3. Nest je media queries.
+Vandaag hebben we een workshop over toegankelijkheid gekregen. Hierin heb ik geleerd dat het belangrijk is om goed te kijken naar hoe je een website toegankelijk kan maken voor mensen met een beperking of mensen die gebruik maken van een screenreader. Daarna heb ik een opdracht gekregen om een website uit mijn omgeving te gaan testen. Ik heb gekozen voor de website van mijn werk: PurpleBird.
 
-* Schrijf 2 punten op waarmee je de leesbaarheid van HTML en CSS kan verbeteren.
+Linkje naar de website: https://purplebird.nl/ 
+Linkje naar mijn bevindingen van de test: https://github.com/ambersr/wcag-audit/wiki#bevindingen-toegankelijkheidstest
 
-1. Zorg ervoor dat de HTML en CSS elementen op de juiste manier ingesprongen zijn.
-2. Maak gebruik van HTML semantieke elemten zoals header, main enz.. i.p.v een div.
+* Wat moet ik doen voor de presentatie van aankomende woensdag?
 
-* Schrijf of welke conventie je vanaf nu gaat overnemen in je eigen code.
-In mijn eigen code had ik al gebruik gemaakt semantieke elementen en de code op de juiste manier laten in springen. Maar zoals het nesten van media queries en gebruik maken van witruimte in mijn code ga/heb ik overgenomen in mijn code. 
-
-Issue naar commit van de aangepaste code: [#20](https://github.com/ambersr/the-client-website/issues/20)
+Ik wil een korte powerpoint maken waarin ik de verschillende tests toeligt.
 
 #  
 
