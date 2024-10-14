@@ -5,6 +5,7 @@
 Vandaag hebben we een workshop over toegankelijkheid gekregen. Hierin heb ik geleerd dat het belangrijk is om goed te kijken naar hoe je een website toegankelijk kan maken voor mensen met een beperking of mensen die gebruik maken van een screenreader. Daarna heb ik een opdracht gekregen om een website uit mijn omgeving te gaan testen. Ik heb gekozen voor de website van mijn werk: PurpleBird.
 
 Linkje naar de website: https://purplebird.nl/ 
+<br>
 Linkje naar mijn bevindingen van de test: https://github.com/ambersr/wcag-audit/wiki#bevindingen-toegankelijkheidstest
 
 * Wat moet ik doen voor de presentatie van aankomende woensdag?
