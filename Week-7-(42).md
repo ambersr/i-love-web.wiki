@@ -18,21 +18,29 @@ Ik wil een korte powerpoint maken waarin ik de verschillende tests toeligt.
 
 * Wat heb ik vandaag gedaan?
 
-Vandaag ben ik bezig geweest met het met het voorbereiden van de sprint review. Ook heb ik een readME aangemaakt, hierin heb ik verteld wat ik heb gemaakt en hoe ik bepaalde punten heb aangepakt. Daarna ben ik verder gaan werken aan de Geveltuin pagina en probeer ik de laatste punten af te ronden voor sprint review van morgen.
+Vandaag ben ik bezig geweest met het verder uitwerken van de WCAG toegankelijkheid test. 
 
-* Schrijf 3 leervragen over de stof die je vandaag hebt gekregen.
-1. Hoe schrijf ik een goede readME?
-2. Wat zijn belangrijke vragen voor een eerste sprint review?
-3. Hoe werkt position absolute met z-index?
+* Benoem 3 dingen die je hebt geleerd
+
+1. Wat een lighthouse test inhoudt.
+2. Wat een handmatige test inhoudt en hoe je deze goed uitvoerd.
+3. Het gebruiken van aria-labels in je code voor toegankelijkheid van je website.
+
+- Beschrijf alle 6 onderwerpen uit de workshop en noteer welke je toe kan passen in je opdracht
+
+1. Links (anchor link) -> Toepassen op mijn website.
+2. Het juist gebruiken van een alt attribuut bij een afbeelding. -> Toepassen op mijn website.
+3. Labels voor invoervelden -> Toepassen op mijn website.
+4. Juiste structuur headings -> Toepassen op mijn website.
+5. Meer informatie en accordeons -> Toepassen op mijn website.
+6. Popups -> Toepassen op mijn website.
 
 #  
 
 ### Dag 44 (17 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag heb ik mijn eerste Sprint Review met de opdrachtgever van Bieb in Bloei. In de ochtend heb ik de belangrijkste punten voor mezelf nog even doorlopen en rond 14:00 was het klantgesprek. Tijdens dit gesprek heb ik mijn werk gepresenteerd aan de opdrachtgever. Ze was erg tevreden, ik heb haar zelfs op nieuwe ideeëen gebracht. Ze had als feedback meegegeven dat ik me mag gaan focussen op het animeren van Harry.
-
-Linkje naar de feedback: https://github.com/ambersr/the-client-website/issues/14 
+Ik heb de opdracht User experience van html gevolgd. En heb ik de repo All Human accessible website geforked en gecloned. Deze heb ik aangevuld met nieuwe code en klaargemaakt voor de code/design review van morgen.
 
 # 
 
