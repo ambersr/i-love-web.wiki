@@ -39,6 +39,17 @@ Linkje naar de feedback: https://github.com/ambersr/the-client-website/issues/14
 ### Dag 45 (18 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we teruggekeken op onze eerste sprint met de opdrachtgever. Ik heb via post its de verschillende fases aangegeven. Op deze manier krijg door de kleuren een goed overzicht van hoe mijn proces in de eerste sprint is verlopen en welke fases ik heb doorlopen. Het is het eind van de eerste sprint dus ik heb ook een aantal retrospects geschreven.
+Vandaag hebben we een code/design review gehad. Tijdens deze test heb ik samen in een duo 4 andere personen hun website getest op toegankelijkheid. We hebben zelf een checklist opgesteld en aan de hand daarvan de verschillende websites getest. Ook heb ik mijn presentatie van afgelopen woensdag gepresenteerd aan een mentor. Hij heeft hier feedback opgegeven in portflow.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/c8b81284-a9e0-415f-a67b-62514180eb6d">
+* Checklist toegankelijkheid
+- AA / AAA text
+- ol & ul
+- :focus
+- Fieldset / legend
+- Button & a (link)
+- img alt
+- Input & Label
+- HTML Validator
+- Content sectioning
+
+<img width="404" alt="image" src="https://github.com/user-attachments/assets/7d559f25-bce1-473f-b119-c2f12e2240cf">
