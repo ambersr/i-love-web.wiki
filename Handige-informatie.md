@@ -4,8 +4,8 @@ Hier plaats ik belangrijke en handige informatie m.b.t code. Op deze manier kan 
 
 ## Aria labels
 
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/0a911da9-485a-481b-889c-eb4d9a1ad368">
-<img width="550" alt="image" src="https://github.com/user-attachments/assets/bb809a3e-b0b1-4f51-80cf-ad71cb83632c">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0a911da9-485a-481b-889c-eb4d9a1ad368">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bb809a3e-b0b1-4f51-80cf-ad71cb83632c">
 
 #
 
