@@ -40,7 +40,9 @@ Vandaag ben ik bezig geweest met het verder uitwerken van de WCAG toegankelijkhe
 ### Dag 44 (17 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Ik heb de opdracht User experience van html gevolgd. En heb ik de repo All Human accessible website geforked en gecloned. Deze heb ik aangevuld met nieuwe code en klaargemaakt voor de code/design review van morgen.
+Vandaag heb ik een workshop gekregen over User Experience van Html. Hierin zijn we ingegaan met op het schrijven van nette code en hoe belangrijk dit is voor de toegankelijkheid van een website. Ook heb ik de repo All Human accessible website geforked en gecloned. Deze heb ik aangevuld met nieuwe code en klaargemaakt voor de code/design review van morgen.
+
+Linkje naar nieuwe code van accordeon: https://github.com/ambersr/all-human-accessible-website/commit/d136b33aca130eb81869feca6b0d2c20776472b2
 
 # 
 
