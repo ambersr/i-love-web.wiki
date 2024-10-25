@@ -66,4 +66,11 @@ Vandaag hebben we een korte uitleg gekregen over het assessment en de opdrachten
 - 12 punten = voldoende, 24 punten = zeer goed
 - DLO staat uitgeschreven hoe het werkt.
 
+- gedragsindicatoren uitleg bij elke criteria.
+
+* Uitleg portflow klaarmaken:
+- DLO statische web
+- zip bestand van al mijn werk van alle sprints.
+- Snapshot toevoegen
+
 <img width="275" alt="image" src="https://github.com/user-attachments/assets/0cfc07ef-8ca2-4d96-ad10-59a1d8b423fb">
