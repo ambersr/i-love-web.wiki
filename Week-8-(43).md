@@ -2,48 +2,54 @@
 
 * Wat heb ik vandaag gedaan?
 
-Vandaag hebben we een workshop over toegankelijkheid gekregen. Hierin heb ik geleerd dat het belangrijk is om goed te kijken naar hoe je een website toegankelijk kan maken voor mensen met een beperking of mensen die gebruik maken van een screenreader. Daarna heb ik een opdracht gekregen om een website uit mijn omgeving te gaan testen. Ik heb gekozen voor de website van mijn werk: PurpleBird.
+Vandaag hebben we een workshop gehad over kleur en contrast. Hier heb ik verschillende tests gedaan waarin ik mijn huidige website test op kleur en toegankelijkheid voor gebruikers met een beperking. Ik heb issues aangemaakt met mijn bevindingen van de kleur contrast tests. Zodra ik deze heb issue heb opgelost sluit ik de issue.
 
-Linkje naar de website: https://purplebird.nl/ 
-<br>
-Linkje naar mijn bevindingen van de test: https://github.com/ambersr/wcag-audit/wiki#bevindingen-toegankelijkheidstest
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9cea367d-99fa-4d7c-84b6-fde5614bb269">
 
-* Wat moet ik doen voor de presentatie van aankomende woensdag?
-
-Ik wil een korte powerpoint maken waarin ik de verschillende tests toeligt.
+Alle issues: 
+- https://github.com/ambersr/all-human-accessible-website/issues/9
+- https://github.com/ambersr/all-human-accessible-website/issues/16
+- https://github.com/ambersr/all-human-accessible-website/issues/10
+- https://github.com/ambersr/all-human-accessible-website/issues/11
+- https://github.com/ambersr/all-human-accessible-website/issues/12
+- https://github.com/ambersr/all-human-accessible-website/issues/13
+- https://github.com/ambersr/all-human-accessible-website/issues/14
+- https://github.com/ambersr/all-human-accessible-website/issues/15
 
 #  
 
-### Dag 43 (16 oktober 2024)
+### Dag 48 (23 oktober 2024)
 
 * Wat heb ik vandaag gedaan?
 
 Vandaag ben ik bezig geweest met het verder uitwerken van de WCAG toegankelijkheid test. 
 
-* Benoem 3 dingen die je hebt geleerd
+* Schrijf 3 dingen die je vandaag hebt gedaan
+1. De verbeterpunten & feedback besproken met Bieb in Bloei teamleden.
+2. Sprint review voorbereiden (vragen voor de opdrachtgever bedenken).
+3. Read me geschreven.
 
-1. Wat een lighthouse test inhoudt.
-2. Wat een handmatige test inhoudt en hoe je deze goed uitvoerd.
-3. Het gebruiken van aria-labels in je code voor toegankelijkheid van je website.
+* Beschrijf 2 verbeteringen die je in je Readme hebt gemaakt sinds vorige keer
+1. Minder uitgebreid (kort maar krachtig).
+2. Belangrijkste punten toegelicht.
 
-- Beschrijf alle 6 onderwerpen uit de workshop en noteer welke je toe kan passen in je opdracht
+* Dit ga ik anders aanpakken tijdens de komende Sprint Review
+Over het algemeen ging alles goed tijdens de vorige sprint review. Wat ik zou kunnen doen is de aantekeningen van de sprintreview gelijk opnemen in mijn projectboard en een issue aanmaken. Op deze manier voorkom je dat je de feedback vergeet en kan je de feedback nog beter doorvoeren in de volgende sprint.
 
-1. Links (anchor link) -> Toepassen op mijn website.
-2. Het juist gebruiken van een alt attribuut bij een afbeelding. -> Toepassen op mijn website.
-3. Labels voor invoervelden -> Toepassen op mijn website.
-4. Juiste structuur headings -> Toepassen op mijn website.
-5. Meer informatie en accordeons -> Toepassen op mijn website.
-6. Popups -> Toepassen op mijn website.
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/2722e722-6fb6-4227-b5b2-1fb0358bb6c0">
 
 #  
 
-### Dag 44 (17 oktober 2024)
+### Dag 49 (24 oktober 2024)
 * Wat heb ik vandaag gedaan? 
-Vandaag was de tweede sprint review met de opdrachtgever. Helaas kon ik hier niet bij zijn. Wel ben ik in de ochtend nog bezig geweest met 
+
+Vandaag was de tweede sprint review met de opdrachtgever. Helaas kon ik hier niet bij zijn. Wel ben ik in de ochtend nog bezig geweest met de voorbereidingen afronden zodat deze in ieder geval klaar staan wanneer ik deze nog nodig heb.
+
+Linkje naar readme: https://github.com/ambersr/all-human-accessible-website/blob/main/README.md
 
 # 
 
-### Dag 45 (18 oktober 2024)
+### Dag 50 (25 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
 Vandaag hebben we een korte uitleg gekregen over het assessment en de opdrachten die we moeten inleveren in portflow.
