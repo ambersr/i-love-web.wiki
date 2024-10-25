@@ -39,25 +39,25 @@ Vandaag ben ik bezig geweest met het verder uitwerken van de WCAG toegankelijkhe
 
 ### Dag 44 (17 oktober 2024)
 * Wat heb ik vandaag gedaan? 
-
-Ik heb de opdracht User experience van html gevolgd. En heb ik de repo All Human accessible website geforked en gecloned. Deze heb ik aangevuld met nieuwe code en klaargemaakt voor de code/design review van morgen.
+Vandaag was de tweede sprint review met de opdrachtgever. Helaas kon ik hier niet bij zijn. Wel ben ik in de ochtend nog bezig geweest met 
 
 # 
 
 ### Dag 45 (18 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we een code/design review gehad. Tijdens deze test heb ik samen in een duo 4 andere personen hun website getest op toegankelijkheid. We hebben zelf een checklist opgesteld en aan de hand daarvan de verschillende websites getest. Ook heb ik mijn presentatie van afgelopen woensdag gepresenteerd aan een mentor. Hij heeft hier feedback opgegeven in portflow.
+Vandaag hebben we een korte uitleg gekregen over het assessment en de opdrachten die we moeten inleveren in portflow.
 
-* Checklist toegankelijkheid
-- AA / AAA text
-- ol & ul
-- :focus
-- Fieldset / legend
-- Button & a (link)
-- img alt
-- Input & Label
-- HTML Validator
-- Content sectioning
+* Aantekeningen:
+- Bewijzen dat je het kan.
+- Midterm: tussenstand hoe sta je ervoor.
+- Leren kennen, werken voor een opdrachtgever -> hoe je dat doet met issues en feedback verwerken, werken voor mensen (toegankelijkheid).
+- HTML, CSS, Responsive, toegankelijkheid, testen
+- Gesprek met 2 docenten. Halfuur tijd. Muller huis
+- LAPTOP MEE!!
+- Spiekbrief mag mee (indicatoren)
+- Vragen (25 min) daarna krijg je de beoordeling.
+- 12 punten = voldoende, 24 punten = zeer goed
+- DLO staat uitgeschreven hoe het werkt.
 
-<img width="404" alt="image" src="https://github.com/user-attachments/assets/7d559f25-bce1-473f-b119-c2f12e2240cf">
+<img width="275" alt="image" src="https://github.com/user-attachments/assets/0cfc07ef-8ca2-4d96-ad10-59a1d8b423fb">
