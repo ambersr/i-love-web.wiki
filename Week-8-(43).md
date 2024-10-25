@@ -52,7 +52,7 @@ Linkje naar readme: https://github.com/ambersr/all-human-accessible-website/blob
 ### Dag 50 (25 oktober 2024)
 * Wat heb ik vandaag gedaan? 
 
-Vandaag hebben we een korte uitleg gekregen over het assessment en de opdrachten die we moeten inleveren in portflow.
+Vandaag hebben we een korte uitleg gekregen over het assessment en de opdrachten die we moeten inleveren in portflow. Daarna heb ik 2 retrospects geschreven en ben ik de laatste punten en issues aan het afronden voor het assessment.
 
 * Aantekeningen:
 - Bewijzen dat je het kan.
