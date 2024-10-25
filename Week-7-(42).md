@@ -2,7 +2,7 @@
 
 * Wat heb ik vandaag gedaan?
 
-Vandaag hebben we een workshop over toegankelijkheid gekregen. Hierin heb ik geleerd dat het belangrijk is om goed te kijken naar hoe je een website toegankelijk kan maken voor mensen met een beperking of mensen die gebruik maken van een screenreader. Daarna heb ik een opdracht gekregen om een website uit mijn omgeving te gaan testen. Ik heb gekozen voor de website van mijn werk: PurpleBird.
+Vandaag hebben we een workshop over toegankelijkheid gekregen. Hierin heb ik geleerd dat het belangrijk is om goed te kijken naar hoe je een website toegankelijk kan maken voor mensen met een beperking of mensen die gebruik maken van een screenreader. Daarna heb ik een opdracht gekregen om een website uit mijn omgeving te gaan testen. Ik heb gekozen voor de website van mijn werk: PurpleBird. Ik heb een lighthouse test een een handmatige test uitgevoerd. In de wiki van de repository WCAG Audit heb ik mijn bevindingen opgeschreven.
 
 Linkje naar de website: https://purplebird.nl/ 
 <br>
@@ -10,7 +10,7 @@ Linkje naar mijn bevindingen van de test: https://github.com/ambersr/wcag-audit/
 
 * Wat moet ik doen voor de presentatie van aankomende woensdag?
 
-Ik wil een korte powerpoint maken waarin ik de verschillende tests toeligt.
+Ik wil een korte powerpoint maken waarin ik de verschillende tests toelicht.
 
 #  
 
