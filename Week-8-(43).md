@@ -6,7 +6,7 @@ Vandaag hebben we een workshop gehad over kleur en contrast. Hier heb ik verschi
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9cea367d-99fa-4d7c-84b6-fde5614bb269">
 
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/b1c9bb39-d266-4a97-acf1-0e32b6167543">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/b1c9bb39-d266-4a97-acf1-0e32b6167543">
 
 Alle issues: 
 - https://github.com/ambersr/all-human-accessible-website/issues/9
