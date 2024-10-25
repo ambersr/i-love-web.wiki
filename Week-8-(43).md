@@ -2,9 +2,11 @@
 
 * Wat heb ik vandaag gedaan?
 
-Vandaag hebben we een workshop gehad over kleur en contrast. Hier heb ik verschillende tests gedaan waarin ik mijn huidige website test op kleur en toegankelijkheid voor gebruikers met een beperking. Ik heb issues aangemaakt met mijn bevindingen van de kleur contrast tests. Zodra ik deze heb issue heb opgelost sluit ik de issue.
+Vandaag hebben we een workshop gehad over kleur en contrast. Hier heb ik verschillende tests gedaan waarin ik mijn huidige website (Geveltuin pagina van Bieb in Bloei) test op kleur en toegankelijkheid voor gebruikers met een beperking. Ik heb issues aangemaakt met mijn bevindingen van de kleur contrast tests. In devtools kun je de kleuren van je pagina aanpassen naar het zicht van iemand met een visuele beperking. (zie afbeelding). 
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9cea367d-99fa-4d7c-84b6-fde5614bb269">
+
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/b1c9bb39-d266-4a97-acf1-0e32b6167543">
 
 Alle issues: 
 - https://github.com/ambersr/all-human-accessible-website/issues/9
