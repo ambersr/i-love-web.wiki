@@ -1,4 +1,4 @@
-### Dag 76 (6 januari 2025)
+### Dag 86 (20 januari 2025)
 
 * Wat heb ik vandaag gedaan?
 
@@ -22,7 +22,7 @@ Ik ga vanaf vanmiddag aan de slag met de stylesheet implementeren op de leertaak
 
 #  
 
-### Dag 78 (8 januari 2025)
+### Dag 88 (22 januari 2025)
 
 * Beschrijf 3 dingen die je geleerd hebt over HTML, en link naar goede bronnen.
 
@@ -52,7 +52,7 @@ Aantekeningen workshop:
 
 #  
 
-### Dag 79 (9 januari 2025)
+### Dag 89 (23 januari 2025)
 
 * Wat heb ik vandaag gedaan? 
 
@@ -79,7 +79,7 @@ Vandaag ben ik bezig geweest met het maken van schetsen en een high fi ontwerp i
 
 # 
 
-### Dag 80 (10 januari 2025)
+### Dag 90 (24 januari 2025)
 
 * Wat heb ik vandaag gedaan? 
 
