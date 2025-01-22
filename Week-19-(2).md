@@ -31,4 +31,4 @@ Aan de hand van de breakdown schets die ik gister heb gemaakt ben ik aan de slag
 
 * Wat heb ik vandaag gedaan? 
 
-Ziek
+Vandaag was ik helaas ziek :(
