@@ -3,6 +3,10 @@
 * Wat heb ik vandaag gedaan?
 
 Vandaag ben ik helaas nog steeds ziek. Vanuit thuis heb ik de workshop Interaction design proberen te volgen. Om verder te gaan met mijn interactie ben ik vandaag eerst aan de slag gegaan om de pagina zo goed mogelijk af te maken. (css en responsive) Dit is enigzins gelukt. Woensdag ben ik van plan de interactie op te pakken!
+
+Linkje naar live website: https://ambersr.github.io/the-startup-responsive-interactive-website/
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/1b026e43-8580-45dd-81ba-e6532705422d" />
  
 #  
 
