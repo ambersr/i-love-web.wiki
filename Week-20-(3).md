@@ -23,11 +23,13 @@ Wireflow 'Knop product aan winkelwagen toevoegen'
 
 * Wat heb ik vandaag gedaan? 
 
-Vandaag heb ik eerst wat inspiratie opgedaan voor mijn interactie. 
+Vandaag heb ik eerst wat inspiratie opgedaan voor mijn interactie 'Toevoegen aan winkelwagen'. 
 
-Deze heb ik hier gedocumenteerd: https://github.com/ambersr/the-startup-responsive-interactive-website/issues/14#issuecomment-2593034658. 
+Hier heb ik het proces gedocumenteerd: https://github.com/ambersr/the-startup-responsive-interactive-website/issues/14#issuecomment-2593034658. 
 
-Daarna ben ik begonnen met een eerste opzet van mijn interactie.
+Daarna ben ik begonnen met het bouwen van mijn interactie. Met tot nu toe dit als eindresultaat! Zodra je op de knop 'Toevoegen aan winkelwagen klikt komt er een pop up in beeld met 'Toevoegen aan winkelwagen'. Daarnaast veranderd ook het aantal in de winkelwagen in navbar.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/cac6be8d-0570-42a2-94ec-2deb9a0f2335" />
 
 # 
 
