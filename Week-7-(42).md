@@ -63,3 +63,7 @@ Vandaag hebben we een code/design review gehad. Tijdens deze test heb ik samen i
 - Content sectioning
 
 <img width="404" alt="image" src="https://github.com/user-attachments/assets/7d559f25-bce1-473f-b119-c2f12e2240cf">
+
+### Lezing Dion Pieters
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/adcf0137-df96-4623-819b-81ae6511f190" />
