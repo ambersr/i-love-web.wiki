@@ -95,3 +95,7 @@ Linkje naar de issue van Marcin over mijn squadpage: https://github.com/julia-st
 
 Linkje naar een blog dat gaat over een effectieve samenwerking tussen frontenders:
 https://www.ironhack.com/nl/blog/effectieve-samenwerking-tussen-frontend-developers-en-ux-ui-designers
+
+### Lezing Vasilis van Gemert
+
+<img width="622" alt="image" src="https://github.com/user-attachments/assets/44e9700b-8d89-4a38-84c6-7564c85813bd" />
