@@ -98,4 +98,4 @@ https://www.ironhack.com/nl/blog/effectieve-samenwerking-tussen-frontend-develop
 
 ### Lezing Vasilis van Gemert
 
-<img width="622" alt="image" src="https://github.com/user-attachments/assets/44e9700b-8d89-4a38-84c6-7564c85813bd" />
+<img width="402" alt="image" src="https://github.com/user-attachments/assets/44e9700b-8d89-4a38-84c6-7564c85813bd" />
