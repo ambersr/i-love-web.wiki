@@ -15,7 +15,9 @@ Maak een nieuwe pagina `oefenen.index` aan.
 
 Alle liquid filter: https://liquidjs.com/filters/overview.html
 
+```
 <p>Het is vandaag {{ 'now' | date }}</p>
+```
 
 De datum kan je ook in ander format weergeven: https://liquidjs.com/filters/date.html
 
