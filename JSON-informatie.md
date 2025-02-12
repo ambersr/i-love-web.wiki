@@ -52,3 +52,13 @@ const personResponseJSON = await personResponse.json()
 personResponseJSON.data.custom = JSON.parse(personResponseJSON.data.custom);
 
 ```
+
+## Routes en query parameters
+
+Request.params
+
+<img width="794" alt="image" src="https://github.com/user-attachments/assets/e67e53aa-58dd-4507-a7df-a291115c3da9" />
+
+Verschil tussen `request.params` & `request.query`
+
+<img width="787" alt="image" src="https://github.com/user-attachments/assets/875c236d-7a97-4f18-bcf8-856360ab5375" />
