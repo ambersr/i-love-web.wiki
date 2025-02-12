@@ -26,3 +26,29 @@ Handig voor het spieken van je data:
 ```
 <details><summary>Data</summary><pre>{{ person | json:4 }}</pre></details>
 ```
+
+## Custom data
+
+String
+
+```
+"{ \"naam\": \"John\", \"leeftijd\": 30 }"
+```
+
+Object
+
+```
+{
+  "naam": "John",
+  "leeftijd": 30
+}
+```
+
+Met JSON.parse() zet je een string om naar een object.
+
+```
+const personResponseJSON = await personResponse.json()
+
+personResponseJSON.data.custom = JSON.parse(personResponseJSON.data.custom);
+
+```
