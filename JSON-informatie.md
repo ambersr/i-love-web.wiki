@@ -55,6 +55,8 @@ personResponseJSON.data.custom = JSON.parse(personResponseJSON.data.custom);
 
 ## Routes en query parameters
 
+params betekent 'pak iets uit de url'.
+
 Request.params
 
 <img width="794" alt="image" src="https://github.com/user-attachments/assets/e67e53aa-58dd-4507-a7df-a291115c3da9" />
