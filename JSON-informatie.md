@@ -64,3 +64,10 @@ Request.params
 Verschil tussen `request.params` & `request.query`
 
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/875c236d-7a97-4f18-bcf8-856360ab5375" />
+
+## Liquid dynamische titel
+
+`{% comment %} {% capture webinar_title %}
+Webinar - {{ webinars[0].title }}
+{% endcapture %} {% endcomment %}
+{% comment %} https://shopify.dev/docs/api/liquid/tags/capture {% endcomment %}`
