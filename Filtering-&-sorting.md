@@ -20,7 +20,9 @@ Operater: `[_or]`
 
 Operater: `[_between]`
 
-`https://fdnd.directus.app/items/person?fields=name,birthdate&filter[birthdate][_nnull]&filter[squads][squad_id][cohort][_eq]=2425&filter[squads][squad_id][tribe][name][_eq]=FDND%20Jaar%201`
+`https://fdnd.directus.app/items/person?fields=name,birthdate&filter[year(birthdate)][_eq]=2002&filter[squads][squad_id][cohort][_eq]=2425&filter[squads][squad_id][tribe][name][_eq]=FDND%20Jaar%201`
 
 ###  Experiment 5: Ik wil alle names en birthdates van studenten met een birthdate in 2002
+
+`https://fdnd.directus.app/items/person?fields=fav_tag&aggregate[count]=fav_tag&groupBy=fav_tag`
 
