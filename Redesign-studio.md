@@ -1,6 +1,6 @@
 ## Redesign studio
 
-In dit document ga ik verder in op hoe wij 
+In dit document ga ik verder in op we de studio kunnen verbeteren.
 
 ### Wat gaat goed?
 
