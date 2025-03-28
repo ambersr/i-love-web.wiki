@@ -30,5 +30,16 @@ Aantekeningen:
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/09dc51ad-b429-435c-8ee3-df144af53539" />
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/9380dfcd-4ea8-435c-bb0f-88eb4e1005ea" />
 
+## Lezing Ischa Gast
 
+Lezing van [Ischa Gast](https://www.linkedin.com/in/ischagast?originalSubdomain=nl), frontend developer bij Schiphol gespecialiseerd in het toegankelijk maken van websites.
 
+Wat heb ik geleerd:
+- Hoe verbeter je de toegankelijkheid? Gebruik correcte HTML, Juiste koppenstructuur, focus styling & goede contrastkleuren.
+- Iedereen heeft een beperking op websites. Dit is afhankelijk van bijvoorbeeld locatie of leeftijd.
+- Het tabben door de website is de eerste stap om je toegankelijkheid te testen. Daarna eventueel een lighthouse test of andere tests.
+
+Aantekeningen:
+<br>
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/7a1b1fda-5544-475c-a0b8-3d9b3d945cc8" />
+<img width="350" alt="Scherm­afbeelding 2025-03-28 om 15 53 34" src="https://github.com/user-attachments/assets/41d8c2c1-2b84-4351-8f85-c2e0b1750166" />
