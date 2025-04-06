@@ -26,5 +26,5 @@ Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het par
 Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | Client-side JavaScript is voor gebruikersinteractie. Server-side JavaScript draait op de server om gegevens te verwerken en terug te sturen naar de browser. | 3
 Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina | Zier [hier](https://github.com/ambersr/the-web-is-for-everyone-interactive-functionality/blob/1e2b60904b82679ec7a8128c0d47135a429ad35e/server.js#L144-L185) hoe ik dit doe voor mijn POST route van de watchlist. | 2
 Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API | Zie [hier](https://github.com/ambersr/the-web-is-for-everyone-interactive-functionality/blob/1e2b60904b82679ec7a8128c0d47135a429ad35e/server.js#L144-L185) hoe ik dit heb gedaan. | 2
-Totaal aantal punten |   | 39 van de 75
+Totaal aantal punten |   | 55 van de 75
 
