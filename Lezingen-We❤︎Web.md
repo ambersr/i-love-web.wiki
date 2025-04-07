@@ -2,6 +2,32 @@
 
 Ik houd hier al mijn lezingen bij die ik heb bijgewoond van We❤︎Web.
 
+## Lezing Vasilis van Gemert
+
+Lezing van [Vasislis van Gemert](https://www.linkedin.com/in/vasilis-van-gemert-360627158?originalSubdomain=nl) over toegankelijkheid, creativiteit en klokken.
+
+Wat heb ik geleerd:
+- Hoe belangrijk toegankelijkheid voor een website is.
+- Quote: Maak leuke dingen :)
+- Leuke site om te kijken: [www.lovenonsense.com](https://lovenonsense.com/)
+
+Aantekeningen:
+<br>
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/2629fa55-c17c-44b6-bd8f-7a0ddc306fa4" />
+
+## Lezing Dion Pieters
+
+Lezing van [Dion Pieters](https://www.dionpieters.dev/) docent FDND, over 'from concept to creation'.
+
+Wat heb ik geleerd:
+- Je eigen portfolio zal nooit helemaal af zijn (nooit perfect)
+- Dion heeft voor een aantal coole bedrijven gewerkt, zoals Spotify
+- Linkje naar Dion zijn [portfolio](https://www.dionpieters.dev/)
+
+Aantekeningen:
+<br>
+<img width="350" alt="image" src="https://github.com/user-attachments/assets/39622c9f-93ba-45d9-99ad-ee6f972477ed" />
+
 ## Lezing Kilian Valkhof
 
 Lezing van [Kilian Valkhof](https://kilianvalkhof.com/) over over hoe en waarom hij Polypane heeft gebouwd.
