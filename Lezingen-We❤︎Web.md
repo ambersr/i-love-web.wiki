@@ -69,3 +69,18 @@ Aantekeningen:
 <br>
 <img width="350" alt="image" src="https://github.com/user-attachments/assets/7a1b1fda-5544-475c-a0b8-3d9b3d945cc8" />
 <img width="350" alt="Scherm­afbeelding 2025-03-28 om 15 53 34" src="https://github.com/user-attachments/assets/41d8c2c1-2b84-4351-8f85-c2e0b1750166" />
+
+## Lezing Niels Leenheer
+
+Lezing van [Niels Leenheer](https://nielsleenheer.com/), over Browsers en HTML.
+
+Wat heb ik geleerd:
+- Browsers negeren elementen die ze niet begrijpen, de browser laat zelfs geen foutmelding zien.
+- Tokenizer gaat teken voor teken door het HTML bestand -> tag name, tag attribute & tag value.
+- `<blink>` element wordt niet meer ondersteund.
+- "HTML is voor iedereen, iedereen mag fouten maken".
+
+Aantekeningen:
+<br>
+<img width="410" alt="image" src="https://github.com/user-attachments/assets/37617bac-dc3d-413a-8769-226e7f57891f" />
+<img width="416" alt="image" src="https://github.com/user-attachments/assets/b9202c32-d790-4b3d-ac10-7d880e5f5170" />
