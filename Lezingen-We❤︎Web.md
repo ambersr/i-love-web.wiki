@@ -84,3 +84,31 @@ Aantekeningen:
 <br>
 <img width="410" alt="image" src="https://github.com/user-attachments/assets/37617bac-dc3d-413a-8769-226e7f57891f" />
 <img width="416" alt="image" src="https://github.com/user-attachments/assets/b9202c32-d790-4b3d-ac10-7d880e5f5170" />
+
+## Lezing Kalok Yeung
+
+Lezing van [Kalok Yeung](https://kalokyeung.com/), Freelance Creative Director/Designer.
+
+Wat heb ik geleerd:
+- Oxytocine (knuffelhormoon) komt vrij als mensen animaties bekijken op je website.
+- Soft UI: ronde vormen en witruimte
+- Motion: Herbruikbare componenten en hover animaties (fluide experience)
+- Sound: Satishfying geluiden en scroll animatie
+- Content: Geen lange teksten en belangrijkste content laten zien
+
+<img width="397" alt="image" src="https://github.com/user-attachments/assets/b4c07ee9-21e5-4287-9c6b-be0b027ae09e" />
+
+## Lezing Hidde de Vries
+
+Lezing van [Hidde de Vries](https://hidde.blog/) over web sustainability (duurzaamheid).
+
+Wat heb ik geleerd:
+- ICT emissions > aviation emissions
+- Progress over perfection!!!
+- Hoe duurzamer werken? Minimaliseren van afbeeldingen/video's, gebruik green hosting & alleen noodzakelijke functionaliteiten toevoegen.
+- Website van Hidde: wwww.hidde.blog-slides.com
+- 'Don't be the reason users upgrade'
+
+<img width="368" alt="image" src="https://github.com/user-attachments/assets/bb65dce1-2835-47ef-ad20-ac25665bae0c" />
+<img width="378" alt="image" src="https://github.com/user-attachments/assets/b3249ceb-4dc2-443b-9716-de59034360c6" />
+
