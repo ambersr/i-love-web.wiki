@@ -1,5 +1,3 @@
-# Coachgesprekken
-
 In het 2e jaar ga ik coachgesprekken voeren met Justus mijn squadleader. Tijdens deze gesprekken bespreek waar ik tegen aanloop en wat mijn zwakke punten zijn. Hiervoor worden tijdens deze gesprekken oplossingen voor bedacht die ik tijdens projecten kan uitvoeren.
 
 ## Gesprek 1
