@@ -127,6 +127,3 @@ Wat heb ik geleerd:
 ## Wat heb ik geleerd
 - De toegankelijkheid richtlijnen zijn niet altijd prettig toegankelijk
 - Leg de lat hoger
- 
-### Wat heb ik geleerd
-- 
