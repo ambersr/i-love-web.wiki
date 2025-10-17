@@ -112,3 +112,21 @@ Wat heb ik geleerd:
 <img width="368" alt="image" src="https://github.com/user-attachments/assets/bb65dce1-2835-47ef-ad20-ac25665bae0c" />
 <img width="378" alt="image" src="https://github.com/user-attachments/assets/b3249ceb-4dc2-443b-9716-de59034360c6" />
 
+## Lezing Vasilis van Gemert
+
+### Aantekeningen
+- Theo Thijssen gebouw 100% toegankelijk
+- het is mogelijk om met rolstoel een gebouw binnen te komen = toegankelijk
+- Toegankelijk is niet altijd goed ondanks het voldoet aan de toegankelijkheid eisen
+- Inclusive design = ontwerpen voor iedereen: consider all contexts, be consistent, prioritise content en add value.
+- [wwww.lovenonsense.com](https://lovenonsense.com/)
+- Exclusive design = voor 1 persoon ontwerpen -> conventies negeren
+- Add nonsense
+- Leg de lat hoger dan de toegankelijkheid richtlijnen
+
+## Wat heb ik geleerd
+- De toegankelijkheid richtlijnen zijn niet altijd prettig toegankelijk
+- Leg de lat hoger
+ 
+### Wat heb ik geleerd
+- 
