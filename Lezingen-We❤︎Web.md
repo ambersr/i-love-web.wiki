@@ -112,6 +112,33 @@ Wat heb ik geleerd:
 <img width="368" alt="image" src="https://github.com/user-attachments/assets/bb65dce1-2835-47ef-ad20-ac25665bae0c" />
 <img width="378" alt="image" src="https://github.com/user-attachments/assets/b3249ceb-4dc2-443b-9716-de59034360c6" />
 
+## Lezing Tolga Doganer
+
+Lezing van [Tolga Doganer](linkedin.com/in/tolga-doganer-1b76aa161?originalSubdomain=nl), frontend developer bij Funda en ex-student van FDND
+
+Wat heb ik geleerd:
+- Altijd belangrijk: Toegankelijkheid, semantiek en responsiveness.
+- Als je een baan zoekt, ga dan bij zoveel mogelijk banen solliciteren ook al vind je het ene bedrijf leuker
+- TS = Inline CSS schrijven
+
+### Aantekeningen
+<img width="432" height="308" alt="image" src="https://github.com/user-attachments/assets/980613c5-dc70-4188-9f31-3dc09a72534b" />
+
+## Lezing Martijn Nieuwenhuizen
+
+Lezing van [Martijn Nieuwenhuizen](http://linkedin.com/in/martijn-nieuwenhuizen-61231998/?originalSubdomain=nl), development lead bij Fresk Digital.
+
+Wat heb ik geleerd:
+- Het proces achter het proces (zie aantekeningen)
+- Don't be lazy, don't be boring
+- Discover & Strategize - Create & Launch - Optimize & Grow
+- Informatief: [zijn portfolio](https://martijnnieuwenhuizen.nl/)
+
+### Aantekeningen
+
+<img width="447" alt="image" src="https://github.com/user-attachments/assets/9c057222-a13b-46cc-b6a8-abafe8cfd0a5" />
+<img width="417" height="196" alt="image" src="https://github.com/user-attachments/assets/a8b1f594-2f27-44f2-8ece-9dadb4878c4e" />
+
 ## Lezing Vasilis van Gemert
 
 ### Aantekeningen
@@ -124,6 +151,6 @@ Wat heb ik geleerd:
 - Add nonsense
 - Leg de lat hoger dan de toegankelijkheid richtlijnen
 
-## Wat heb ik geleerd
+### Wat heb ik geleerd
 - De toegankelijkheid richtlijnen zijn niet altijd prettig toegankelijk
 - Leg de lat hoger
