@@ -1,4 +1,4 @@
-## Onderzoek variable fonts
+# Onderzoek variable fonts
 
 Wij maken binnen ons project gebruik van het font: Clash Display. Op de website heb ik het font geüpload. 
 
@@ -7,7 +7,7 @@ Wij maken binnen ons project gebruik van het font: Clash Display. Op de website 
 - [Link naar de onze font Archivo
 ](https://wakamaifondue.com/)
 
-1. Wat zijn de eigenschappen van ons font?
+## 1. Wat zijn de eigenschappen van ons font?
 
 ### Clash Display
 - Characters: 380
