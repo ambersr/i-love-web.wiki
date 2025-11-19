@@ -7,7 +7,7 @@ Wij maken binnen ons project gebruik van het font: Clash Display. Op de website 
 - [Link naar de onze font Archivo
 ](https://wakamaifondue.com/)
 
-## 1. Wat zijn de eigenschappen van ons font?
+## 1. Wat zijn de eigenschappen van onze fonts?
 
 ### Clash Display
 - Characters: 380
@@ -28,3 +28,7 @@ Wij maken binnen ons project gebruik van het font: Clash Display. Op de website 
 - Format: TrueType
 - Filename: Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
 - Version: Version 2.001
+
+## 2. Analyseer de variable axes van het variable font?
+
+## 3. Maak een experiment in CodePen
