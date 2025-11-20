@@ -50,6 +50,11 @@ Bij een variable font kun je met wght de dikte dynamisch aanpassen bijvoorbeeld 
 
 In dit experiment heb ik het variable font Archivo gebruikt. Bij hoveren over het element verandert de gewicht axis `(wght)` van het font, waardoor de letters visueel dikker worden als je er met de muis overheen gaat.
 
+### Informatieve bronnen:
+- https://codepen.io/dlyck/pen/eYZRBdN
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts
+- https://web.dev/articles/variable-fonts
+
 ### Uitleg in stappen:
 1. Startwaarde instellen: In `font-variation-settings` geef je het begin gewicht `(wght)` van het font aan.
 2. Transition toevoegen: transition: 700ms ease; zorgt dat de verandering van gewicht soepel verloopt bij hover.
