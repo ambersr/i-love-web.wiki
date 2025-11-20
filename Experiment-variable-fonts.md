@@ -58,7 +58,27 @@ In dit experiment heb ik het variable font Archivo gebruikt. Bij hoveren over he
 ### Uitleg in stappen:
 1. Startwaarde instellen: In `font-variation-settings` geef je het begin gewicht `(wght)` van het font aan.
 2. Transition toevoegen: transition: 700ms ease; zorgt dat de verandering van gewicht soepel verloopt bij hover.
-3. Voeg een hover styling toe: In h1:hover wijzig je het gewicht naar een hogere waarde. Hierdoor lijkt de tekst dikker wanneer je erover hovered.
+3. Voeg een hover styling toe: In `h1:hover` wijzig je het gewicht naar een hogere waarde. Hierdoor lijkt de tekst dikker wanneer je erover hovered.
+
+Zie voorbeeld hieronder:
+
+```css
+h1 {
+  letter-spacing: -3px;
+  transition: 700ms ease;
+  font-variation-settings: "wght" 311;
+  margin-bottom: 0.8rem;
+  font-size: 5em;
+  font-family: 'Archivo', serif;
+  color: deeppink;
+  text-align: center;
+}
+
+h1:hover {
+  font-variation-settings: "wght" 682; 
+  letter-spacing: 1px;
+}
+```
 
 ### Bekijk hieronder het resultaat:
 [Link naar de CodePen](https://codepen.io/ambersr/pen/RNaZRda)
