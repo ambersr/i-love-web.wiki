@@ -154,3 +154,33 @@ Wat heb ik geleerd:
 ### Wat heb ik geleerd
 - De toegankelijkheid richtlijnen zijn niet altijd prettig toegankelijk
 - Leg de lat hoger
+
+## Lezing Trystian Offerman
+
+### Aantekeningen
+- Staff engineer
+- Decathlon: Frans bedrijf, actief in 79 landen. Kantoor gevesdtigd in Lille, Parijs, Nantes en Amsterdam.
+- E-commerce voor de 16 grootste bedrijven.
+- Amsterdam hub voornamelijk gericht op e-commerce en data.
+- E-commerce opgesplitst in: Upper funnel en lower funnel.
+- Upper funnel: Navigatie, product pagina, CMS team, aanbevelingen, product API, search en ranking en SEO
+- Product page team voorbeeld: Engineering manager, product manager, 2x designer, content design, UX design, 6x Frontend engineers.
+- Een pagina is nooit af, deze moet worden doorontwikkeld.
+- Stacks: Next.js, React i.c.m Typescript en Node.
+- Next.js is een React framework for building full-stack web applicaties. Het combineert server-side js, statische site, routing en data ophalen en developer experience.
+- A design system is a central, shared source of truth that contains the visual, interaction, and code standards used to build a consistent visual interface.
+- A suite of guidelines, reusable components, modules and templates including.
+- Typografie en kleuren in een apart document.
+- Design token
+- Design and engineering speak the same language.
+- Native UI: IOS en Android
+- Waarom belangrijk? Consistency, Efficiency, Scalability, improved collaboration, quality, Accessiblity, onboarding and training
+- Foundations: colors, assets icons, typography
+- Make sure components are: composable, flexible (properties), accessible, themed, well documented, consistent en stable and predictable
+- 
+
+### Wat heb ik geleerd?
+- Een design system is een gedeeld document/bestand dat visuals, interacties en code standaarden bevat die je kan toepassen binnen je project.
+- Native UI: is een UI speciaal voor IOS en Android
+- Zorg ervoor dat je herbruikbare elementen op een website als component inzet
+- 
