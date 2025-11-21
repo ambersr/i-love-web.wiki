@@ -177,10 +177,8 @@ Wat heb ik geleerd:
 - Waarom belangrijk? Consistency, Efficiency, Scalability, improved collaboration, quality, Accessiblity, onboarding and training
 - Foundations: colors, assets icons, typography
 - Make sure components are: composable, flexible (properties), accessible, themed, well documented, consistent en stable and predictable
-- 
 
 ### Wat heb ik geleerd?
 - Een design system is een gedeeld document/bestand dat visuals, interacties en code standaarden bevat die je kan toepassen binnen je project.
 - Native UI: is een UI speciaal voor IOS en Android
 - Zorg ervoor dat je herbruikbare elementen op een website als component inzet
-- 
