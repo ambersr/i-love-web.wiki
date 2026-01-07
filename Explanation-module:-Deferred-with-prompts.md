@@ -7,6 +7,11 @@ Module: Deferred:
 - In het voorbeeld worden de chapters eerst klaargezet.
 - Chapter 1 start gelijk maar chapter 2 en 3 staan nog in de wacht om op een later moment af te spelen.
 
+### Conclusie
+
+Chapter 2 en chapter 3 worden niet meteen uitgevoerd.
+Ze staan klaar, maar wachten tot de gebruiker klikt.
+
 ```
 import { chapterOne } from './chapter-one.js'
 import { chapterTwo } from './chapter-two.js'
