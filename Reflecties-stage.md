@@ -11,10 +11,17 @@ Mijn stage bestaat uit 2x 10 weken. Ik elke 10 weken zal ik 2 reflectiegesprekke
 - Gesprek met: Remy (stagebegeleider)
 
 #### Wat gaat er goed?
-- punten
+
+- Je bent erg betrokken en heel nieuwsgierig
+- Je vraagt feedback en pakt snel deze feedback op
+- Je toont initiatief binnen het team
+- Je werkt zelfstandig aan je taken
+- Je communiceert duidelijk over je voortgang
 
 #### Wat kan er beter?
-- punten
+
+- Geen punten voor verbetering, ga zo door :)
+- Blijf jezelf uitdagen in complexere taken
 
 #### Conclusie
 
