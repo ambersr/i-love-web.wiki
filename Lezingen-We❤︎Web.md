@@ -182,3 +182,12 @@ Wat heb ik geleerd:
 - Een design system is een gedeeld document/bestand dat visuals, interacties en code standaarden bevat die je kan toepassen binnen je project.
 - Native UI: is een UI speciaal voor IOS en Android
 - Zorg ervoor dat je herbruikbare elementen op een website als component inzet
+
+## Lezing Robin (oud student)
+
+### Aantekeningen
+- Werkt bij Q42
+- Screen reader only classes
+- Accessibility enhancet de ervaring voor iedereen
+- Er is altijd een ervaring van een persoon die de toegankelijkheid naloopt.
+- Er komt een Europese wet voor toegankelijkheid
