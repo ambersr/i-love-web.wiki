@@ -78,3 +78,24 @@ automatisch dezelfde vorm.
   );
 }
 
+```
+
+### EAA in 2026
+
+#### Veranderingen in wetgeving voor websites in 2026
+
+In 2026 veranderen er verschillende regels voor websites binnen Europa. Bedrijven moeten steeds beter rekening houden met privacy, toegankelijkheid en transparantie richting gebruikers. Er wordt ook strenger gecontroleerd of websites zich aan deze regels houden. Dit betekent dat websites duidelijker moeten zijn over hoe ze met gegevens omgaan en dat digitale diensten voor meer mensen toegankelijk moeten zijn.
+
+#### Hoe dit in 2025 was
+
+In 2025 zijn al belangrijke stappen gezet richting deze veranderingen. Zo ging de European Accessibility Act op 28 juni 2025 in. Deze wet zorgt ervoor dat websites en digitale diensten toegankelijk moeten zijn voor iedereen, bijvoorbeeld ook voor mensen met een visuele of motorische beperking. Bedrijven kregen hiermee de verantwoordelijkheid om hun websites beter bruikbaar en inclusiever te maken.
+
+#### Wat er vanaf 2026 nog bijkomt
+
+Vanaf 2026 komen er nog meer regels bij, bijvoorbeeld rondom kunstmatige intelligentie. Met de Artificial Intelligence Act moeten websites duidelijk maken wanneer gebruikers met AI te maken hebben, zoals bij chatbots of automatische systemen. Het doel hiervan is dat bezoekers weten wanneer ze met een computerprogramma communiceren en niet met een persoon.
+
+#### Wat ik hiervan geleerd heb
+- Als webdeveloper moet je niet alleen aan design en code denken maar ook aan wetgeving.
+- Toegankelijkheid wordt steeds belangrijker bij het maken van websites.
+- Websites moeten duidelijk zijn over het gebruik van data en technologie, zoals AI.
+- Het is belangrijk om op de hoogte te blijven van nieuwe regels, omdat deze invloed hebben op hoe je websites ontwikkelt.
