@@ -22,3 +22,18 @@ Mijn stage bestaat uit 2x 10 weken. Ik elke 10 weken zal ik 2 reflectiegesprekke
 
 - Geen punten voor verbetering, ga zo door :)
 - Blijf jezelf uitdagen in complexere taken
+
+### Reflectie endterm
+
+- Datum: 16 maart
+- Tijd: 14:00
+
+Het volgende heeft Remy naar mij toegestuurd:
+
+>In de afgelopen periode heeft ze zich sterk ontwikkeld binnen het team. Ze maakt nieuwe werkzaamheden snel eigen, werkt in een hoog tempo en levert daarbij zorgvuldige resultaten. Ze denkt actief mee en pakt taken zelfstandig op. Daarbij laat ze zien dat ze initiatief neemt en verantwoordelijkheid voelt voor wat ze doet.
+
+>In het dagelijks werk is ze prettig in de samenwerking: betrokken, gemotiveerd en betrouwbaar. Ze neemt feedback goed aan en weet dit direct toe te passen. Daardoor schakelt ze snel en blijft de kwaliteit van haar werk hoog.
+
+>Ik ben erg tevreden over haar inzet en de manier waarop ze haar stage invult. Ze werkt efficiënt, levert een waardevolle bijdrage en laat zien dat ze veel potentie heeft.
+
+
