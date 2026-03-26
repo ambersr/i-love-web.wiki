@@ -1,6 +1,6 @@
 # Reflecties stage
 
-Mijn stage bestaat uit 2x 10 weken. Ik elke 10 weken zal ik 2 reflectiegesprekken inplannen met mijn stagebegeleider. Tijdens dit gesprek bespreken we wat er goed gaat, wat er minder gaat. Deze inzichten neem ik mee naar mijn volgende reflectie.
+Mijn stage bestaat uit 2x 10 weken. Elke 10 weken zal ik 2 reflectiegesprekken inplannen met mijn stagebegeleider. Tijdens dit gesprek bespreken we wat er goed gaat, wat er minder gaat. Deze inzichten neem ik mee naar mijn volgende reflectie.
 
 ## Sprint 19 (eerste 10 weken)
 
@@ -22,6 +22,10 @@ Mijn stage bestaat uit 2x 10 weken. Ik elke 10 weken zal ik 2 reflectiegesprekke
 
 - Geen punten voor verbetering, ga zo door :)
 - Blijf jezelf uitdagen in complexere taken
+
+#### Conclusie
+
+De eerste 5 weken van mijn stage zijn erg leerzaam geweest. Ik merk dat mijn nieuwsgierigheid, betrokkenheid en zelfstandigheid goed opvallen binnen het team. Het is fijn om te horen dat mijn stagebegeleider dit bevestigt. Het ontvangen en toepassen van feedback gaat veel beter dan verwacht. Ik merk dat ik op stage hier minder moeite mee heb dus dat is echt heel erg fijn. Voor de komende weken wil ik op deze manier verder doorgaan, ik ben zelf ook erg tevreden over mijn stageperiode en het is erg fijn om te horen dat mijn stagebedrijf hier hetzelfde over denkt.
 
 ### Reflectie endterm
 
