@@ -191,3 +191,13 @@ Wat heb ik geleerd:
 - Accessibility enhancet de ervaring voor iedereen
 - Er is altijd een ervaring van een persoon die de toegankelijkheid naloopt.
 - Er komt een Europese wet voor toegankelijkheid
+
+## Lezing Bram Duvigneau
+
+### Aantekeningen
+- Waarom gekozen voor dit vak? Veel werk in en leuk om creatief bezig te zijn
+- Begonnen als backend developer en later doorgegroeid in accessibility werk
+- De meeste apps zijn ontwikkeld voor de aandeelhouder 
+- Een LLM is getraind op wat er al was. Jij bent getraind op wat jij hebt gemaakt.
+- We bouwen niet om het bouwen maar echt goede dingen bouwen
+- Voiceover in mac voor het voorlezen van teksten (screen reader)
