@@ -102,6 +102,10 @@ Vanaf 2026 komen er nog meer regels bij, bijvoorbeeld rondom kunstmatige intelli
 
 ## Prompts voor developers
 
+**Links die ik hiervoor heb gebruikt:**
+- https://addyosmani.com/blog/ai-coding-workflow/
+- https://thenewstack.io/prompt-engineering-for-developers/
+
 ### Wat is een prompt?
 Een prompt is eigenlijk alles wat je aan een LLM vraagt. Het is de input die je zelf schrijft om een bepaald antwoord of resultaat terug te krijgen. Hoe je die prompt formuleert, bepaalt voor een groot deel wat je terugkrijgt.
 
