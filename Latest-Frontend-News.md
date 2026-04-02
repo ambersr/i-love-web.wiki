@@ -99,3 +99,47 @@ Vanaf 2026 komen er nog meer regels bij, bijvoorbeeld rondom kunstmatige intelli
 - Toegankelijkheid wordt steeds belangrijker bij het maken van websites.
 - Websites moeten duidelijk zijn over het gebruik van data en technologie, zoals AI.
 - Het is belangrijk om op de hoogte te blijven van nieuwe regels, omdat deze invloed hebben op hoe je websites ontwikkelt.
+
+## Prompts voor developers
+
+### Wat is een prompt?
+Een prompt is eigenlijk alles wat je aan een LLM vraagt. Het is de input die je zelf schrijft om een bepaald antwoord of resultaat terug te krijgen. Hoe je die prompt formuleert, bepaalt voor een groot deel wat je terugkrijgt.
+
+### Wat betekent prompt engineering?
+Prompt engineering betekent dat je bewust en slim nadenkt over hoe je je vraag stelt aan AI. Het gaat dus niet alleen om *wat* je vraagt, maar vooral *hoe* je het vraagt.
+
+Als frontend developer kun je AI gebruiken voor dingen zoals:
+- code genereren  
+- bugs oplossen  
+- uitleg krijgen over bepaalde concepten  
+
+Wat ik vooral uit het artikel van Addy Osmani haal, is dat AI pas echt goed werkt als je zelf duidelijk bent.  
+
+Je kunt het eigenlijk vergelijken met samenwerken met een collega:  
+als je vaag bent, krijg je ook een vaag antwoord. Maar als je precies uitlegt wat je bedoelt, krijg je veel betere en bruikbare output.
+
+### Hoe schrijf je goede prompts als developer?
+Een paar dingen waar je op moet letten:
+
+- **Wees specifiek**  
+  Zeg niet alleen “maak een website”, maar benoem welke tools je gebruikt, zoals React, Node.js of een bepaalde library.
+
+- **Geef context**  
+  Leg uit wat je doel is, voor wie je iets maakt en wat je al hebt. Bijvoorbeeld: “Ik heb al een formulier, maar de validatie werkt nog niet goed.”
+
+- **Geef structuur aan je vraag**  
+  Maak duidelijk wat je verwacht:
+  - wil je code?  
+  - een uitleg?  
+  - een stap-voor-stap oplossing?  
+
+- **Werk iteratief**  
+  Verwacht niet meteen het perfecte antwoord. Stel vervolgvragen en stuur bij. Dat hoort er juist bij.
+
+- **Vraag om uitleg (niet alleen code)**  
+  Dit helpt je om het zelf beter te begrijpen, in plaats van alleen iets te kopiëren.
+
+### Wat ik hieruit meeneem
+Wat ik vooral heb geleerd, is dat een LLM geen “magische oplossing” is, maar meer een tool waar je goed mee moet leren werken.  
+
+Hoe beter jij je vraag stelt, hoe beter het resultaat. En dat maakt prompten eigenlijk ook gewoon een skill die je moet ontwikkelen als developer.
