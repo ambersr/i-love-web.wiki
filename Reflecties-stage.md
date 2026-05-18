@@ -62,5 +62,3 @@ De afgelopen 10 weken van mijn stage zijn erg leerzaam geweest. Ik heb gemerkt d
 
 #### Conclusie
 
-
-
