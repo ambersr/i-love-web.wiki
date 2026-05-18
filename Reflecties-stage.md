@@ -44,3 +44,23 @@ Het volgende heeft Remy naar mij toegestuurd:
 
 De afgelopen 10 weken van mijn stage zijn erg leerzaam geweest. Ik heb gemerkt dat ik snel nieuwe taken oppak en zelfstandig kan werken, iets wat goed wordt gewaardeerd door mijn stagebegeleider en het team. Het ontvangen en toepassen van feedback gaat soepel, waardoor ik sneller kan schakelen en mijn werk zorgvuldig kan doen. Ik voel me zelfverzekerder in mijn rol en het is fijn om te merken dat mijn inzet en betrokkenheid opvallen. Voor de komende weken wil ik deze lijn doorzetten, mezelf blijven uitdagen met nieuwe en complexere taken, en mijn vaardigheden verder ontwikkelen zodat ik nog meer kan bijdragen aan het team.
 
+## Sprint 20 (eerste 15 weken)
+
+### Reflectie midterm 
+
+- Datum: 18 mei
+- Tijd: 12:30 
+- Gesprek met: Remy (stagebegeleider)
+
+#### Wat gaat er goed?
+
+- 
+
+#### Wat kan er beter?
+
+- 
+
+#### Conclusie
+
+
+
