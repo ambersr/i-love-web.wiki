@@ -201,3 +201,18 @@ Wat heb ik geleerd:
 - Een LLM is getraind op wat er al was. Jij bent getraind op wat jij hebt gemaakt.
 - We bouwen niet om het bouwen maar echt goede dingen bouwen
 - Voiceover in mac voor het voorlezen van teksten (screen reader)
+
+### Wat heb ik geleerd
+- 
+
+## Lezing Joes Koppers
+- Ontwerper UI/UX en Developer
+- Achtergrond: kunstacademie
+- Link naar de portfolio: https://use.media/
+- Houdt van interactie, hoe iets animeert en werkt. Hoe gaat de gebruiker ermee om.
+- https://clippingmagic.com/
+- https://biblio-graph.org/public/
+- 100prcnt.film
+
+
+
