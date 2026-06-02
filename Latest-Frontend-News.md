@@ -147,3 +147,44 @@ Een paar dingen waar je op moet letten:
 Wat ik vooral heb geleerd, is dat een LLM geen “magische oplossing” is, maar meer een tool waar je goed mee moet leren werken.  
 
 Hoe beter jij je vraag stelt, hoe beter het resultaat. En dat maakt prompten eigenlijk ook gewoon een skill die je moet ontwikkelen als developer.
+
+## Vindbaarheid in AI modellen
+- Bron: Frankwatching
+- Link: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+
+### Samenvatting
+Het document gaat over hoe websites zichtbaar kunnen blijven in Google Search, nu Google steeds meer AI gebruikt. Denk aan AI-antwoorden of samenvattingen die boven gewone zoekresultaten kunnen verschijnen.
+
+Wat ik interessant vond, is dat Google zegt dat SEO niet verdwijnt door AI. De basis blijft eigenlijk hetzelfde: Google moet je website nog steeds kunnen vinden, lezen en begrijpen.
+
+### Belangrijke punten uit het document zijn:
+- Je moet vooral content maken voor mensen, niet alleen voor zoekmachines.
+- Goede content is duidelijk, betrouwbaar en nuttig.
+- Het gaat niet alleen om zoekwoorden, maar vooral om de waarde voor de bezoeker.
+- Technische SEO blijft belangrijk.
+-Je hebt geen speciale AI-trucjes nodig om zichtbaar te worden.
+
+Google legt uit dat een website goed opgebouwd moet zijn. De pagina moet snel laden, goed werken op mobiel en makkelijk te begrijpen zijn voor Google. Als een website technisch niet goed werkt, wordt het moeilijker om zichtbaar te worden in zoekresultaten.
+
+Ook vind ik het opvallend dat Google zegt dat je niet speciaal voor AI hoeft te schrijven. Je hoeft dus geen aparte bestanden te maken of teksten kunstmatig aan te passen. Het belangrijkste blijft dat je bezoekers echt helpt met goede informatie.
+
+### Voorbeelden van goede content zijn:
+- teksten met duidelijke uitleg
+- eigen voorbeelden of ervaring
+- betrouwbare informatie
+- afbeeldingen of video’s die iets toevoegen
+- een logische structuur op de pagina
+
+### Wat ik hiervan geleerd heb
+Ik heb geleerd dat AI Search SEO niet vervangt, maar juist verder bouwt op bestaande SEO. Dat vond ik wel interessant, omdat je misschien zou denken dat AI alles verandert.
+
+Voor mij is de belangrijkste les dat een website niet alleen gemaakt moet zijn om hoog in Google te komen. Een website moet vooral nuttig zijn voor de bezoeker.
+
+### Daarom neem ik vooral deze punten mee:
+- Schrijf voor mensen, niet alleen voor Google of AI.
+- Zorg dat je content echt iets toevoegt.
+- Maak je website technisch goed en duidelijk.
+- Gebruik geen trucjes, maar focus op kwaliteit.
+- Een goede website helpt de gebruiker én is daardoor beter te begrijpen voor Google.
+
+Kort gezegd heb ik geleerd dat kwaliteit steeds belangrijker wordt. Als je content duidelijk, eerlijk en behulpzaam is, heb je meer kans om zichtbaar te blijven, ook in zoekresultaten met AI.
