@@ -219,3 +219,5 @@ input:checked + label {
 
 Eigenlijk een hele simpele manier waar je dus helemaal geen JS voor nodig hebt. Ik vond het erg leuk om dit experimentje te doen. Dit laat ook zien dat je ontzettend veel met alleen CSS kan.
 
+Link naar het experiment in CodePen: https://codepen.io/Amber-Schalker/pen/emBMOLw
+
