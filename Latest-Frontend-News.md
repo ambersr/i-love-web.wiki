@@ -188,3 +188,34 @@ Voor mij is de belangrijkste les dat een website niet alleen gemaakt moet zijn o
 - Een goede website helpt de gebruiker én is daardoor beter te begrijpen voor Google.
 
 Kort gezegd heb ik geleerd dat kwaliteit steeds belangrijker wordt. Als je content duidelijk, eerlijk en behulpzaam is, heb je meer kans om zichtbaar te blijven, ook in zoekresultaten met AI.
+
+## Experiment animatie reveal tekst
+- Bron: CSS tricks
+- Link: https://css-tricks.com/revealing-text-with-css-letter-spacing/
+
+Voor deze opdracht heb ik een kleine tekstanimatie gemaakt met HTML en CSS. De animatie werkt met een checkbox. Als je op de checkbox klikt, verschijnt de tekst met een reveal-effect. Klik je nog een keer, dan verdwijnt de tekst ook weer met een animatie.
+
+Het lijkt heel ingewikkeld maar eigenlijk is het heel erg simpel:
+
+1. Je maakt gebruik van `input` element waarmee je de `label` die buiten de input staat in en uit elkaar kan switchen
+2. Op het label element `letter-spacing: -1ch` om de letters eerst over elkaar heen te laten vallen.
+3. Wanneer input:checked + label is laat dan de tekst zichtbaar worden met een animaite.
+
+Zie de code hieronder:
+
+```
+label {
+  letter-spacing: -1ch;
+  color: #fff;
+  opacity: 0;
+  transition: letter-spacing 0.6s, opacity 0.4s;
+}
+
+input:checked + label {
+  letter-spacing: 0ch;
+  opacity: 1;
+}
+```
+
+Eigenlijk een hele simpele manier waar je dus helemaal geen JS voor nodig hebt. Ik vond het erg leuk om dit experimentje te doen. Dit laat ook zien dat je ontzettend veel met alleen CSS kan.
+
