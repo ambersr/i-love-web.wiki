@@ -93,8 +93,6 @@ Het gesprek bevestigde voor mij dat ik mij de afgelopen periode verder heb ontwi
 
 #### Conclusie
 
-Conclusie
-
 De feedback die Remy en Kiki voor mij hebben achtergelaten, bevestigt dat ik tijdens mijn stage een sterke ontwikkeling heb doorgemaakt. Het is waardevol om terug te lezen dat mijn leergierigheid, zelfstandigheid, communicatie en professionele houding worden gezien en gewaardeerd.
 
 Ik merk dat ik tijdens deze stage niet alleen technisch ben gegroeid, maar ook sterker ben geworden in samenwerken, reflecteren en initiatief nemen. Deze feedback laat mij zien dat ik op de goede weg ben binnen mijn ontwikkeling als professional. Dit neem ik mee in mijn verdere groei binnen het vakgebied.
