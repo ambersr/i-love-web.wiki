@@ -52,18 +52,18 @@ De afgelopen 10 weken van mijn stage zijn erg leerzaam geweest. Ik heb gemerkt d
 - Tijd: 12:30 
 - Gesprek met: Remy (stagebegeleider)
 
-### Wat gaat er goed?
+#### Wat gaat er goed?
 - Je werkt zelfstandig en pakt nieuwe werkzaamheden snel op
 - Je toont veel initiatief binnen klantprojecten
 - Je communiceert duidelijk over je voortgang en werkzaamheden
 - Je neemt feedback goed aan en verwerkt deze direct
 - Je bent betrokken bij het team en denkt actief mee
 
-### Wat kan er beter?
+#### Wat kan er beter?
 - Geen verbeterpunten
 - Ga vooral door met de bovenstaande punten ik vind dit heel fijn om te zien!
 
-### Conclusie
+#### Conclusie
 Het gesprek bevestigde voor mij dat ik mij de afgelopen periode verder heb ontwikkeld binnen mijn stage. Ik merk dat ik steeds zelfstandiger werk en met meer vertrouwen nieuwe taken oppak. Daarnaast vind ik het fijn om terug te horen dat mijn communicatie, betrokkenheid en manier van samenwerken worden gewaardeerd binnen het team. Het feit dat er geen verbeterpunten naar voren kwamen geeft mij vertrouwen in mijn huidige werkwijze. Voor de komende periode wil ik deze lijn voortzetten, mezelf blijven uitdagen met nieuwe werkzaamheden en zoveel mogelijk blijven leren binnen de verschillende projecten.
 
 ### Reflectie endterm
@@ -71,7 +71,7 @@ Het gesprek bevestigde voor mij dat ik mij de afgelopen periode verder heb ontwi
 - Datum: 4 juni
 - Door: Remy en Kiki (stagebegeleider)
 
-### Het volgende hebben ze met mij gedeeld:
+#### Het volgende hebben ze met mij gedeeld:
 
 #### Reflectie Kiki
 
@@ -91,7 +91,7 @@ Het gesprek bevestigde voor mij dat ik mij de afgelopen periode verder heb ontwi
 
 >Wij kijken zeer positief terug op haar stageperiode en zien in haar een sterke basis voor verdere ontwikkeling binnen het vakgebied.
 
-### Conclusie
+#### Conclusie
 
 Conclusie
 
